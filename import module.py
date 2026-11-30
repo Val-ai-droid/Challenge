@@ -55,6 +55,37 @@ seats = 45
 print("Buses:", math.ceil(pupils / seats))
 print("Ordinary division:", round (pupils / seats, 2))
 
+import math
+
+print(math.gcd(18, 24))  # найбільший спільний дільник
+print(math.lcm(4, 6))  # найменше спільне кратне
+print(math.prod([2, 3, 4]))  # добуток усіх чисел списку
+print(math.hypot(3, 4))   # гіпотенуза (теорема Піфагора)
+
+import math
+
+a, b = 18, 24
+d = math.gcd(a, b)
+print(f"{a}/{b} = {a // d}/{b // d}")
+
+import math 
+
+total = 0.1 + 0.2
+print(total == 0.3)
+print(math.isclose(total, 0.3))
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
