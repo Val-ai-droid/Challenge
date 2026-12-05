@@ -29,3 +29,12 @@ print(path)
 print(os.path.basename(path))
 print(os.path.dirname(path))
 
+import os
+
+name, ext = os.path.splitext("song.mp3")
+print(name)
+print(ext)
+print(os.path.splitext("photo.final.jpg"))
+
+
+
