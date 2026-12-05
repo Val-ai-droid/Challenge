@@ -4,3 +4,10 @@ for i in range(3, 0, -1):
     print(i)
     time.sleep(0.3)
 print("Start!")
+
+import time
+
+start = time.perf_counter()
+time.sleep(0.2)
+elapsed = time.perf_counter() - start
+print("Was there a pause?", elapsed >= 0.2)
