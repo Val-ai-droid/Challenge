@@ -71,7 +71,13 @@ import os
 
 print(os.path.join("school", "10-A", "journal.txt"))
 
+import os
 
+files = ["cat.jpg", "notes.txt", "dog.jpg", "song.mp3"]
+for name in files:
+    if os.path.splitext(name)[1] == ".jpg":
+        print(name)
+        
 
 
 
