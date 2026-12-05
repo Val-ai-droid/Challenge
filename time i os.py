@@ -46,5 +46,15 @@ print(os.path.isdir("photos/2026"))
 print(os.path.isfile("photos/note.txt"))
 print(sorted(os.listdir("photos")))
 
+import os
+
+with open("draft.txt", "w", encoding="utf-8") as f:
+    f.write("draft")
+os.rename("draft.txt", "final.txt")
+print(os.listdir())
+os.remove("final.txt")
+print(os.listdir())
+
+
 
 
