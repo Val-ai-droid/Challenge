@@ -60,5 +60,18 @@ import os
 token = os.environ.get("BOT_TOKEN", "not specified")
 print("Token:", token)
 
+import time
+
+for i in range(5, 0, -1):
+    print(i)
+    time.sleep(0.1)
+print("Starting!")
+
+import os
+
+print(os.path.join("school", "10-A", "journal.txt"))
+
+
+
 
 
