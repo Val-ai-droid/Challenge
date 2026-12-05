@@ -55,6 +55,10 @@ print(os.listdir())
 os.remove("final.txt")
 print(os.listdir())
 
+import os
+
+token = os.environ.get("BOT_TOKEN", "not specified")
+print("Token:", token)
 
 
 
