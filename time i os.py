@@ -36,5 +36,15 @@ print(name)
 print(ext)
 print(os.path.splitext("photo.final.jpg"))
 
+import os
+
+os.makedirs("photos/2026", exist_ok=True)
+with open("photos/note.txt", "w", encoding="utf-8") as f:
+    f.write("Photo from the hike")
+print(os.path.exists("photos"))
+print(os.path.isdir("photos/2026"))
+print(os.path.isfile("photos/note.txt"))
+print(sorted(os.listdir("photos")))
+
 
 
