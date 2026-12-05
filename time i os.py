@@ -21,3 +21,11 @@ for n in range(1_000_000):
 elapsed = time.perf_counter() - start
 print("Sum:", total)
 print(f"Time: {elapsed:.3f} c")
+
+import os
+
+path = os.path.join("school", "10-A", "magazine.txt")
+print(path)
+print(os.path.basename(path))
+print(os.path.dirname(path))
+
