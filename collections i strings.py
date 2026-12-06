@@ -70,6 +70,16 @@ text ="Hello, world! How are you?"
 clean = "".join([ch for ch in text if ch not in string.punctuation])
 print(clean)
 
+import random 
+import string
+
+random.seed(2026)
+chars = string.ascii_letters + string.digits
+password = ""
+for _ in range(10):
+    password += random.choice(chars)
+print(password)
+
 
 
 
