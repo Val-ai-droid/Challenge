@@ -97,3 +97,10 @@ groups = defaultdict(list)
 for word in words:
     groups[word[0]].append(word)
 print(dict(groups))
+
+from collections import namedtuple
+
+City = namedtuple("City", "name population")
+cities = [City("Kyiv", 2952000), City("Lviv", 717000), City("Odessa", 1010000)]
+biggest = max(cities, key=lambda c: c.population)
+print(biggest.name)
