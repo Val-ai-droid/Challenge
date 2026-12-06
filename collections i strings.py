@@ -60,5 +60,16 @@ p2 = p._replace(x=10)
 print(p, p2)
 p = 5
 
+import string
+
+print(string.ascii_lowercase)
+print(string.digits)
+print(string.punctuation)
+
+text ="Hello, world! How are you?"
+clean = "".join([ch for ch in text if ch not in string.punctuation])
+print(clean)
+
+
 
 
