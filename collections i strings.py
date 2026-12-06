@@ -32,3 +32,12 @@ for category, amount in expenses:
     totals[category] += amount 
 print(dict(totals))
 
+from collections import defaultdict
+
+students = [("Olga", "10-A"), ("Petro", "10-B"), ("Iryna", "10-A"), ("Maksym", "10-B"), ("Sofiya", "10-C")]
+by_class = defaultdict(list)
+for name, cls in students:
+    by_class[cls].append(name)
+for cls, names in by_class.items():
+    print(cls, "-", ",".join(names))
+
