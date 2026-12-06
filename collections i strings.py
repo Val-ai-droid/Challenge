@@ -50,4 +50,15 @@ print(milk.name, milk.price)
 print(milk[0])
 print("Due for payment:", milk.price * milk.qty)
 
+from collections import namedtuple
+
+Point = namedtuple("Point", "x y")
+p = Point(3, 4)
+x, y = p
+print(x + y)
+p2 = p._replace(x=10)
+print(p, p2)
+p = 5
+
+
 
