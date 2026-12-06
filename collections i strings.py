@@ -104,3 +104,19 @@ City = namedtuple("City", "name population")
 cities = [City("Kyiv", 2952000), City("Lviv", 717000), City("Odessa", 1010000)]
 biggest = max(cities, key=lambda c: c.population)
 print(biggest.name)
+
+import string
+
+text = "Kyiv2026!"
+letters = digits = other = 0
+for ch in text:
+    if ch in string.ascii_letters:
+        letters += 1
+    elif ch in string.digits:
+        digits += 1
+    else:
+        other += 1
+print("Letters:", letters)
+print("Digits:", digits)
+print("Other:", other)
+
