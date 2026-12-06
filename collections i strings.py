@@ -23,4 +23,12 @@ groups = defaultdict(list)
 for kind, name in pets:
     groups[kind].append(name)
 print(dict(groups))
-    
+
+from collections import defaultdict
+
+expenses = [("food", 250), ("transport", 40), ("food",180), ("cinema", 150), ("transport", 40)]
+totals = defaultdict(int)
+for category, amount in expenses:
+    totals[category] += amount 
+print(dict(totals))
+
