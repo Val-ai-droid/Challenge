@@ -90,3 +90,10 @@ from collections import Counter
 
 print(Counter("kolobok")["o"])
 
+from collections import defaultdict
+
+words = ["apple", "pear", "berry", "pumpkin", "plum"]
+groups = defaultdict(list)
+for word in words:
+    groups[word[0]].append(word)
+print(dict(groups))
