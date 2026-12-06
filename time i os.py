@@ -77,7 +77,14 @@ files = ["cat.jpg", "notes.txt", "dog.jpg", "song.mp3"]
 for name in files:
     if os.path.splitext(name)[1] == ".jpg":
         print(name)
-        
+
+import os 
+
+os.makedirs("homework/math", exist_ok=True)
+os.makedirs("homework/history", exist_ok=True)
+print(sorted(os.listdir("homework")))
+
+
 
 
 
