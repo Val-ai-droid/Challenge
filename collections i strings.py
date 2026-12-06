@@ -80,6 +80,10 @@ for _ in range(10):
     password += random.choice(chars)
 print(password)
 
+from collections import Counter
 
+grades = [10, 8, 10, 12, 8, 10, 9]
+grade, times = Counter(grades).most_common(1)[0]
+print(f"Most frequent grade: {grade} ({times} times)")
 
 
