@@ -41,3 +41,13 @@ for name, cls in students:
 for cls, names in by_class.items():
     print(cls, "-", ",".join(names))
 
+from collections import namedtuple
+
+Product = namedtuple("Product", ["name", "price", "qty"])
+milk = Product("Milk", 42.5, 2)
+print(milk)
+print(milk.name, milk.price)
+print(milk[0])
+print("Due for payment:", milk.price * milk.qty)
+
+
