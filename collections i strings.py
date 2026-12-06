@@ -120,3 +120,14 @@ print("Letters:", letters)
 print("Digits:", digits)
 print("Other:", other)
 
+import string
+
+ABC = string.ascii_lowercase
+text = "abc xyz"
+result = ""
+for ch in text:
+    if ch in ABC:
+        result += ABC[(ABC.index(ch) + 1) % 26]
+    else:
+        result += ch
+print(result)
