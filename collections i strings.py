@@ -16,3 +16,11 @@ print("Total words:", words.total())
 words.update(["tea", "tea"])
 print(words)
 
+from collections import defaultdict
+
+pets = [("cat", "Murchik"), ("dog", "Bobik"), ("cat", "Rudyk")]
+groups = defaultdict(list)
+for kind, name in pets:
+    groups[kind].append(name)
+print(dict(groups))
+    
