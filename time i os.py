@@ -84,6 +84,19 @@ os.makedirs("homework/math", exist_ok=True)
 os.makedirs("homework/history", exist_ok=True)
 print(sorted(os.listdir("homework")))
 
+import os
+
+city = os.environ.get("CITY", "Kyiv")
+print("Weather for the city", city)
+
+import time
+
+for ch in "Hello":
+    print(ch, end="", flush=True)
+    time.sleep(0.05)
+print()
+    
+
 
 
 
