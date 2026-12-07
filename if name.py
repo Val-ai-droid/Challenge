@@ -32,4 +32,16 @@ def main():
 
 if __name__ == "__main__":
     main()
-        
+
+from pathlib import Path
+
+Path("tools.py").write_text(
+    'def double(x):\n    return x * 2\n\nif __name__ == "__main__":\n  print("Tekst:", double(5))\n',
+    encoding="utf-8",
+)
+
+import tools
+
+print("Main program:", tools.double(21))
+
+
