@@ -19,3 +19,17 @@ Path("weather.py").write_text(
 import weather
 import weather
 print("City:", weather.CITY)
+
+def with_vat(price):
+    return round(price *1.2, 2)
+
+
+def main():
+    print("Module check:")
+    print(with_vat(100))
+    print(with_vat(49.99))
+
+
+if __name__ == "__main__":
+    main()
+        
