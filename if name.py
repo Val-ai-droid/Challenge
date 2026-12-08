@@ -1,5 +1,7 @@
 from pathlib import Path
 
+import numbers
+
 Path("greetings.py").write_text(
     'def hello(name):\n   return f"Hello, {name}!"\n',
 )
@@ -48,5 +50,14 @@ print("Name:", __name__)
 if __name__ == "__main__":
     print("Launched directly")
 
-    
+def average(grades):
+    return round(sum(grades) / len(grades), 1)
+
+def best(grades):
+    return max(grades)
+
+if __name__ == "__main__":
+    marks =[10, 8, 11, 12]
+    print("Average:", average(marks))
+    print("Best:", best(marks))
 
