@@ -61,3 +61,14 @@ if __name__ == "__main__":
     print("Average:", average(marks))
     print("Best:", best(marks))
 
+def km_to_miles(km):
+    return round(km * 0.621, 1)
+
+
+def main():
+    print(km_to_miles(10))
+
+
+if __name__ == "__main__":
+    main()
+        
