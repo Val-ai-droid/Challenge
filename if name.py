@@ -71,4 +71,18 @@ def main():
 
 if __name__ == "__main__":
     main()
-        
+
+import random
+from pathlib import Path
+
+Path("dice.py").write_text(
+    'import random\n\ndef roll():\n    return random.randint(1, 6)\n',
+    encoding="utf-8",
+)
+
+import dice 
+
+random.seed(1)
+print(dice.roll())
+
+
