@@ -85,4 +85,16 @@ import dice
 random.seed(1)
 print(dice.roll())
 
+def uah_to_usd(uah, rate=41.5):
+    return round(uah / rate, 2)
+
+def usd_to_uah(usd, rate=41.5):
+    return round(usd * rate, 2)
+
+
+if __name__ == "__main__":
+    print("1000 uah =", uah_to_usd(1000), "$")
+    print("50 $ =", usd_to_uah(50), "uah")
+    
+
 
