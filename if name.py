@@ -44,4 +44,9 @@ import tools
 
 print("Main program:", tools.double(21))
 
+print("Name:", __name__)
+if __name__ == "__main__":
+    print("Launched directly")
+
+    
 
