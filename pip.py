@@ -76,3 +76,11 @@ from collections import Counter
 
 basket = ["apple", "banana", "apple", "pear", "apple", "banana"]
 print(dict(Counter(basket)))
+
+from datetime import date
+
+DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+deadline = [date(2026, 11, 20), date(2026, 11, 23), date(2026, 12, 1)]
+for d in deadline:
+    print(f"{d:%d.%m} - {DAYS[d.weekday()]}")
+    
