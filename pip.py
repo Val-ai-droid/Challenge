@@ -90,4 +90,12 @@ random.seed(49)
 numbers = random.sample(range(1, 50), 6)
 print(sorted(numbers))
 
+from collections import defaultdict
 
+purchases =[("bread", 32), ("coffee", 210), ("bread", 32), ("cheess", 145), ("coffee", 210)]
+spent = defaultdict(int)
+for item, price in purchases:
+    spent[item] += price
+for item, total in spent.items():
+    print(f"{item}: {total} uah")    
+    
