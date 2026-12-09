@@ -9,4 +9,15 @@ try:
 except ModuleNotFoundError as e:
     print("Error:", e)
     print("Install it using a command: pip install magic_cats") 
-           
+
+try:
+    import fancy_colors
+    has_colors =True
+except ModuleNotFoundError:
+    has_colors = False
+
+if has_colors:
+    print("Generating a color-coded report")
+else:
+    print("Library fancy_colors is missing-outputting plain text")    
+
