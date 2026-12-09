@@ -67,3 +67,8 @@ from random import choice, seed
 seed(4)
 films = ["Shadows of forgottenn ancestors", "Cyborgs", "Mavka", "Dovbush"]
 print("We are watching:", choice(films))
+
+from datetime import date
+
+print((date(2026, 11, 12) - date(2026, 3, 8)).days)
+
