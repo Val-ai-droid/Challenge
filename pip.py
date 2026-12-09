@@ -56,4 +56,14 @@ with open("deps.json", "w", encoding="utf-8") as f:
     json.dump(deps, f, indent=2)
 with open("deps.json", "r", encoding="utf-8") as f:
     loader = json.load(f)
-print("flask:", loader["flask"])      
+print("flask:", loader["flask"])
+
+import math as m
+
+print(m.hypot(6, 8))
+
+from random import choice, seed
+
+seed(4)
+films = ["Shadows of forgottenn ancestors", "Cyborgs", "Mavka", "Dovbush"]
+print("We are watching:", choice(films))
