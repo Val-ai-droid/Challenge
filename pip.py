@@ -19,5 +19,16 @@ except ModuleNotFoundError:
 if has_colors:
     print("Generating a color-coded report")
 else:
-    print("Library fancy_colors is missing-outputting plain text")    
+    print("Library fancy_colors is missing-outputting plain text")  
+
+import sys
+
+print("Python version:", sys.version_info.major)
+print("Python version:", sys.version_info >= (3, 10))
+
+deps =["requests==2.32.3", "pandas==2.2.3", "flask==3.1.0"]
+for line in deps:
+    name, version = line.split("==")
+    print(f"{name}: {version}")
+    
 
