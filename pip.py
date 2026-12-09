@@ -83,4 +83,11 @@ DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sun
 deadline = [date(2026, 11, 20), date(2026, 11, 23), date(2026, 12, 1)]
 for d in deadline:
     print(f"{d:%d.%m} - {DAYS[d.weekday()]}")
-    
+
+import random
+
+random.seed(49)
+numbers = random.sample(range(1, 50), 6)
+print(sorted(numbers))
+
+
