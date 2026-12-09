@@ -30,5 +30,13 @@ deps =["requests==2.32.3", "pandas==2.2.3", "flask==3.1.0"]
 for line in deps:
     name, version = line.split("==")
     print(f"{name}: {version}")
-    
 
+advice = {"charts": "matplotlib", "tables": "pandas", "web": "flask", "bots": "aiogram"}
+goal = input("What do you want to do?")
+print("Try:", advice.get(goal, "I don't know of such a problem"))
+
+try:
+    import super_charts
+except ModuleNotFoundError as e:
+    print(f"Module {e.name} not established")
+    
