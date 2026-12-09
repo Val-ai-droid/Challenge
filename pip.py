@@ -98,4 +98,14 @@ for item, price in purchases:
     spent[item] += price
 for item, total in spent.items():
     print(f"{item}: {total} uah")    
-    
+
+from collections import namedtuple
+
+Student = namedtuple("Student", "name grade")
+group = [Student("Olga", 11), Student("Petro", 9), Student("Ira", 12), Student("Maksym", 10)]
+good = [s for s in group if s.grade >= 10]
+for s in sorted(good, key=lambda s: s.grade, reverse=True):
+        print(s.name, s.grade)
+
+
+
