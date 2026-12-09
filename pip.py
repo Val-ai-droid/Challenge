@@ -39,4 +39,21 @@ try:
     import super_charts
 except ModuleNotFoundError as e:
     print(f"Module {e.name} not established")
-    
+
+from pathlib import Path
+
+Path("requirements.txt").write_text("requests==2.32.3\nflask==3.1.0\npytest==8.3.4\n", encoding="utf-8")
+lines = Path("requirements.txt").read_text(encoding="utf-8").splitlines()
+print("Dependencies:", len(lines))
+
+import json
+
+deps = {}
+for line in ["requests==2.32.3", "flask==3.1.0"]:
+    name, version = line.split("==")
+    deps[name] = version
+with open("deps.json", "w", encoding="utf-8") as f:
+    json.dump(deps, f, indent=2)
+with open("deps.json", "r", encoding="utf-8") as f:
+    loader = json.load(f)
+print("flask:", loader["flask"])      
