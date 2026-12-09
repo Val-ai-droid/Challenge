@@ -72,3 +72,7 @@ from datetime import date
 
 print((date(2026, 11, 12) - date(2026, 3, 8)).days)
 
+from collections import Counter
+
+basket = ["apple", "banana", "apple", "pear", "apple", "banana"]
+print(dict(Counter(basket)))
