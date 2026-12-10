@@ -141,4 +141,14 @@ start = date(2026, 11, 16)
 for i in range(5):
     d = start + timedelta(days=i)
     print(DAYS[d.weekday()], d.strftime("%d.%m"))
+
+import string
+from collections import Counter
+
+text = "Coffee, coffee and coffee again! Tea? Tea is also good, but coffee is better."
+clean = "".join([ch for ch in text.lower() if ch not in string.punctuation])
+top = Counter(clean.split()).most_common(3)
+for word, n in top:
+    print(word, n)
     
+
