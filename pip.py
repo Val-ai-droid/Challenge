@@ -133,5 +133,12 @@ print("Lowercase letters:", has_lower)
 print("Upper letters:", has_upper)
 print("Numbers:", has_digit)
 print("Special characters:", has_punct)
-                    
 
+from datetime import date, timedelta
+
+DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+start = date(2026, 11, 16)
+for i in range(5):
+    d = start + timedelta(days=i)
+    print(DAYS[d.weekday()], d.strftime("%d.%m"))
+    
