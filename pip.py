@@ -107,5 +107,31 @@ good = [s for s in group if s.grade >= 10]
 for s in sorted(good, key=lambda s: s.grade, reverse=True):
         print(s.name, s.grade)
 
+from datetime import date
 
+today = date(2026, 11, 12)
+day, month = input("Birthday(DD.MM):").split(".")
+bday = date(today.year, int(month), int(day))
+if bday < today:
+    bday = date(today.year + 1, int(month), int(day))
+print("Days until the holiday:", (bday - today).days)
+
+import string
+
+password = "Kvitka#2026"
+has_lower = has_upper = has_digit = has_punct = False
+for ch in password:
+    if ch in string.ascii_lowercase:
+        has_lower = True
+    elif ch in string.ascii_uppercase:
+        has_upper = True
+    elif ch in string.digits:
+        has_digit = True
+    elif ch in string.punctuation:
+        has_punct = True
+print("Lowercase letters:", has_lower)
+print("Upper letters:", has_upper)
+print("Numbers:", has_digit)
+print("Special characters:", has_punct)
+                    
 
