@@ -150,5 +150,14 @@ clean = "".join([ch for ch in text.lower() if ch not in string.punctuation])
 top = Counter(clean.split()).most_common(3)
 for word, n in top:
     print(word, n)
-    
 
+import random
+from collections import Counter
+
+random.seed(1)
+rolls = Counter()
+for _ in range(600):
+    rolls[random.randint(1, 6)] += 1
+for face in range(1, 7):
+    print(f"{face}: {rolls[face]}")
+        
