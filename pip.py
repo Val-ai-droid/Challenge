@@ -160,4 +160,12 @@ for _ in range(600):
     rolls[random.randint(1, 6)] += 1
 for face in range(1, 7):
     print(f"{face}: {rolls[face]}")
-        
+
+from datetime import date, timedelta
+
+today = date(2026, 11, 12)
+loans = [("Kobzar", date(2026, 10, 20)), ("Zahar Berkut", date(2026, 11, 5)), ("Tiger Catchers", date(2026,11, 12))]
+for title, taken in loans:
+    due = taken + timedelta(days=14)
+    if due < today:
+        print(f"{title}: overdue by {(today - due).days} days. (it was nacessary to {due:%d.%m})")
