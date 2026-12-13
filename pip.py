@@ -169,3 +169,18 @@ for title, taken in loans:
     due = taken + timedelta(days=14)
     if due < today:
         print(f"{title}: overdue by {(today - due).days} days. (it was nacessary to {due:%d.%m})")
+
+from collections import Counter
+
+
+def report(grades):
+    avg = round(sum(grades) / len(grades), 1)
+    top = Counter(grades).most_common(1)[0][0]
+    return f"Ratings: {len(grades)}, average: {avg}, most frequent: {top}"
+
+def main():
+    print(report([11, 9, 11, 12, 9]))
+
+if __name__ == "__main__":
+    main()
+        
