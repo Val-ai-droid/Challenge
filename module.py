@@ -14,5 +14,14 @@ barsik = Cat()
 print(type(murka))
 print(murka == barsik)
 
+class Cat:
+    pass 
+
+murka = Cat()
+murka.name = "Murka"
+murka.age = 2
+print(murka.name, "-", murka.age, "years")
+
+
 
 
