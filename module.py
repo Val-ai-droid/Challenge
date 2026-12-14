@@ -22,6 +22,12 @@ murka.name = "Murka"
 murka.age = 2
 print(murka.name, "-", murka.age, "years")
 
+class Book:
+    pass
+
+b = Book()
+print(type(b))
+
 
 
 
