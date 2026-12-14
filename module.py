@@ -41,6 +41,17 @@ print(type(True))
 print(type(None))
 print(type((1, 2)))
 
+class Cat:
+    pass
+
+a = Cat()
+b = Cat()
+c = a
+print(a == b)
+print(a == c)
+
+
+
 
 
 
