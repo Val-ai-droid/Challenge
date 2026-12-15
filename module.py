@@ -52,13 +52,13 @@ print(a == c)
 
 
 class Book:
-    def __unit__(self, title, author, pages):
+    def __init__(self, title, author, pages):
         self.title = title
         self.author = author
         self.pages = pages
 
-b = Book("The forest song", "Lesya Ukrainka", 128)
-print(f"{b.title} - {b.author}, {b.pages} p.")
+b = Book("Лісова пісня", "Леся Українка", 128)
+print(f"{b.title} — {b.author}, {b.pages} с.")
 
 
 
