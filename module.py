@@ -60,7 +60,14 @@ class Book:
 b = Book("Лісова пісня", "Леся Українка", 128)
 print(f"{b.title} — {b.author}, {b.pages} с.")
 
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+        self.area = width * height
 
+r = Rectangle(4, 6)
+print("Площа:", r.area)
 
 
 
