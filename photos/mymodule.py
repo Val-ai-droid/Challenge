@@ -48,3 +48,13 @@ class Circle:
 c = Circle(3)
 print(c.area(), c.length())
 
+class Student:
+    def __init__(self, name, grades):
+        self.name = name
+        self.grades = grades
+
+    def average(self):
+        return sum(self.grades) / len(self.grades)
+
+s = Student("Оля", [10, 8, 12])
+print(f"{s.name}: {s.average()}")
