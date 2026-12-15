@@ -74,3 +74,21 @@ class Rectangle:
 
 Rectangle(3, 7).describe()
 
+class Greeter:
+    def __init__(self, name):
+        self.name = name
+
+    def greet(self, hour):
+        if hour < 12:
+            word = "Доброго ранку"
+        elif hour < 18:
+            word = "Доброго дня"
+        else:
+            word = "Доброго вечора"
+        print(f"{word}, {self.name}!")
+
+g = Greeter("Оля")
+g.greet(9)
+g.greet(14)
+g.greet(20)
+
