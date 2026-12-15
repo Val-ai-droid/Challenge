@@ -133,3 +133,20 @@ w.add(50)
 w.spend(200)
 w.spend(120)
 print("Залишок:", w.money)
+
+class Car:
+    def __init__(self, brand):
+        self.brand = brand
+        self.km = 0
+
+    def drive(self, distance):
+        self.km += distance
+
+a = Car("Skoda")
+b = Car("Toyota")
+a.drive(120)
+a.drive(30)
+b.drive(500)
+print(a.brand, a.km)
+print(b.brand, b.km)
+
