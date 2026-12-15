@@ -150,3 +150,24 @@ b.drive(500)
 print(a.brand, a.km)
 print(b.brand, b.km)
 
+class Playlist:
+    def __init__(self):
+        self.songs = []
+
+    def add(self, song):
+        self.songs.append(song)
+
+    def count(self):
+        return len(self.songs)
+
+    def show(self):
+        for i, song in enumerate(self.songs, start=1):
+            print(f"{i}. {song}")
+
+pl = Playlist()
+pl.add("Обійми")
+pl.add("Стефанія")
+pl.add("Червона рута")
+print("Пісень:", pl.count())
+pl.show()
+
