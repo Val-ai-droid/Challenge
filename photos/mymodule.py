@@ -92,3 +92,25 @@ g.greet(9)
 g.greet(14)
 g.greet(20)
 
+class Lamp:
+    def __init__(self):
+        self.is_on = False
+
+    def turn_on(self):
+        self.is_on = True
+
+    def turn_off(self):
+        self.is_on = False
+
+    def status(self):
+        if self.is_on:
+            print("Лампа увімкнена")
+        else:
+            print("Лампа вимкнена")
+
+lamp = Lamp()
+lamp.status()
+lamp.turn_on()
+lamp.status()
+lamp.turn_off()
+lamp.status()
