@@ -15,3 +15,10 @@ class Cup:
 c = Cup(250)
 print(c.volume)
 
+class Temperature:
+    def __init__(self, celsius):
+        self.celsius = celsius
+        self.fahrenheit = celsius * 9 / 5 + 32
+
+t = Temperature(25)
+print(t.celsius, t.fahrenheit)
