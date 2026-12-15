@@ -171,3 +171,19 @@ pl.add("Червона рута")
 print("Пісень:", pl.count())
 pl.show()
 
+class Student:
+    def __init__(self, name, grades):
+        self.name = name
+        self.grades = grades
+
+    def average(self):
+        return sum(self.grades) / len(self.grades)
+
+students = [
+    Student("Оля", [10, 9, 11]),
+    Student("Тарас", [7, 8, 9]),
+    Student("Ніна", [12, 11]),
+]
+best = max(students, key=lambda s: s.average())
+print(f"Найкращий: {best.name} ({best.average()})")
+
