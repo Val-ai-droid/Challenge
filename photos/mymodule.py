@@ -32,3 +32,19 @@ class Cat:
 
 Cat("Мурка").meow()
 
+
+import math
+
+class Circle:
+    def __init__(self, radius):
+        self.radius = radius
+
+    def area(self):
+        return round(math.pi * self.radius ** 2, 2)
+
+    def length(self):
+        return round(2 * math.pi * self.radius, 2)
+
+c = Circle(3)
+print(c.area(), c.length())
+
