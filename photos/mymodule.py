@@ -114,3 +114,22 @@ lamp.turn_on()
 lamp.status()
 lamp.turn_off()
 lamp.status()
+
+class Wallet:
+    def __init__(self, money=0):
+        self.money = money
+
+    def add(self, amount):
+        self.money += amount
+
+    def spend(self, amount):
+        if amount > self.money:
+            print("Не вистачає грошей")
+        else:
+            self.money -= amount
+
+w = Wallet(100)
+w.add(50)
+w.spend(200)
+w.spend(120)
+print("Залишок:", w.money)
