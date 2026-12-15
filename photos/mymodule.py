@@ -22,3 +22,13 @@ class Temperature:
 
 t = Temperature(25)
 print(t.celsius, t.fahrenheit)
+
+class Cat:
+    def __init__(self, name):
+        self.name = name
+
+    def meow(self):
+        print(f"{self.name}: Мяу!")
+
+Cat("Мурка").meow()
+
