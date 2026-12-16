@@ -450,3 +450,25 @@ class Movie:
         return f"{self.title} ({self.year})"
 
 print(Movie("Мавка. Лісова пісня", 2023))
+
+class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self.balance = balance
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            raise ValueError("Сума має бути додатною")
+        if amount > self.balance:
+            raise ValueError(f"Недостатньо коштів: є {self.balance} грн")
+        self.balance -= amount
+
+acc = BankAccount("Оля", 300)
+for amount in [100, -5, 500, 150]:
+    try:
+        acc.withdraw(amount)
+        print(f"Знято {amount} грн, залишок {acc.balance} грн")
+    except ValueError as e:
+        print("Помилка:", e)
+
+        
