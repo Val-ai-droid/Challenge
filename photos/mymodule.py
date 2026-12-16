@@ -574,3 +574,19 @@ car.drive(100)
 car.drive(150)
 car.drive(50)
 
+class Employee:
+    raise_percent = 10
+
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def apply_raise(self):
+        self.salary = round(self.salary * (100 + Employee.raise_percent) / 100)
+
+staff = [Employee("Оля", 20000), Employee("Тарас", 25000)]
+Employee.raise_percent = 15
+for e in staff:
+    e.apply_raise()
+    print(e.name, e.salary)
+    
