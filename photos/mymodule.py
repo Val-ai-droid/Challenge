@@ -223,3 +223,12 @@ class Product:
         return self.price * (100 + Product.vat) / 100
 
 print(Product("Ручка", 100).price_with_vat())
+
+class Bus:
+    wheels = 6
+
+a = Bus()
+b = Bus()
+a.wheels = 8
+Bus.wheels = 4
+print(a.wheels, b.wheels)
