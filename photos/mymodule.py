@@ -338,3 +338,27 @@ shelf.add(Book("Тигролови"))
 shelf.add(Book("Енеїда"))
 print("На полиці:", shelf.count())
 shelf.show()
+
+class Item:
+    def __init__(self, name, price, qty):
+        self.name = name
+        self.price = price
+        self.qty = qty
+
+class Order:
+    def __init__(self):
+        self.items = []
+
+    def add(self, item):
+        self.items.append(item)
+
+    def total(self):
+        s = 0
+        for it in self.items:
+            s += it.price * it.qty
+        return s
+
+order = Order()
+order.add(Item("Піца", 180, 2))
+order.add(Item("Сік", 45, 3))
+print("До сплати:", order.total(), "грн")
