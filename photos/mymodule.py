@@ -301,3 +301,16 @@ class Ticket:
         return f"Квиток на «{self.film}», ряд {self.row}"
 
 print(Ticket("Мавка", 5))
+
+class Engine:
+    def __init__(self, power):
+        self.power = power
+
+class Car:
+    def __init__(self, brand, engine):
+        self.brand = brand
+        self.engine = engine
+
+engine = Engine(150)
+car = Car("Toyota", engine)
+print(f"{car.brand}: {car.engine.power} к.с.")
