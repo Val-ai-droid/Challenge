@@ -390,3 +390,27 @@ g.add(Student("Оля", 9))
 g.add(Student("Тарас", 8))
 g.add(Student("Ніна", 11.5))
 print(f"{g.title}: середній {g.average()}, найкращий {g.best().name}")
+
+class Song:
+    def __init__(self, title, seconds):
+        self.title = title
+        self.seconds = seconds
+
+class Playlist:
+    def __init__(self):
+        self.songs = []
+
+    def add(self, song):
+        self.songs.append(song)
+
+    def duration(self):
+        total = 0
+        for song in self.songs:
+            total += song.seconds
+        return f"{total // 60}:{total % 60:02d}"
+
+pl = Playlist()
+pl.add(Song("Обійми", 200))
+pl.add(Song("Стефанія", 185))
+pl.add(Song("Шум", 241))
+print("Тривалість:", pl.duration())
