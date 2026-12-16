@@ -532,3 +532,28 @@ w.take("цвяхи", 70)
 w.add("фарба", 3)
 w.report()
 
+class Student:
+    def __init__(self, name):
+        self.name = name
+        self.grades = []
+
+    def add_grade(self, grade):
+        if 1 <= grade <= 12:
+            self.grades.append(grade)
+        else:
+            print(f"Оцінка {grade} неможлива (шкала 1–12)")
+
+    def average(self):
+        if not self.grades:
+            return 0
+        return round(sum(self.grades) / len(self.grades), 1)
+
+    def __str__(self):
+        return f"{self.name}, оцінок: {len(self.grades)}, середній бал: {self.average()}"
+
+s = Student("Тарас")
+for g in [10, 15, 7, 0, 12]:
+    s.add_grade(g)
+print(s)
+
+
