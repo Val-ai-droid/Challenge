@@ -211,3 +211,15 @@ Dog("Рекс")
 Dog("Бім")
 Dog("Сірко")
 print("Собак:", Dog.count)
+
+class Product:
+    vat = 20
+
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def price_with_vat(self):
+        return self.price * (100 + Product.vat) / 100
+
+print(Product("Ручка", 100).price_with_vat())
