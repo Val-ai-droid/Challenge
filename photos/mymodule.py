@@ -279,3 +279,15 @@ class Clock:
 print(Clock(9, 5))
 print(Clock(18, 30))
 
+class Student:
+    def __init__(self, name, grades):
+        self.name = name
+        self.grades = grades
+
+    def average(self):
+        return sum(self.grades) / len(self.grades)
+
+    def __str__(self):
+        return f"{self.name}: {len(self.grades)} оцінки, середній бал {self.average():.2f}"
+
+print(Student("Оля", [10, 9, 12]))
