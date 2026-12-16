@@ -414,3 +414,16 @@ pl.add(Song("Обійми", 200))
 pl.add(Song("Стефанія", 185))
 pl.add(Song("Шум", 241))
 print("Тривалість:", pl.duration())
+
+class Square:
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        return self.side ** 2
+
+    def perimeter(self):
+        return 4 * self.side
+
+sq = Square(5)
+print(sq.area(), sq.perimeter())
