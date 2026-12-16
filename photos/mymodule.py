@@ -291,3 +291,13 @@ class Student:
         return f"{self.name}: {len(self.grades)} оцінки, середній бал {self.average():.2f}"
 
 print(Student("Оля", [10, 9, 12]))
+
+class Ticket:
+    def __init__(self, film, row):
+        self.film = film
+        self.row = row
+
+    def __str__(self):
+        return f"Квиток на «{self.film}», ряд {self.row}"
+
+print(Ticket("Мавка", 5))
