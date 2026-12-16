@@ -556,4 +556,21 @@ for g in [10, 15, 7, 0, 12]:
     s.add_grade(g)
 print(s)
 
+class Car:
+    def __init__(self, brand, fuel):
+        self.brand = brand
+        self.fuel = fuel
+
+    def drive(self, km):
+        need = km * 7 / 100
+        if need > self.fuel:
+            print(f"{self.brand}: не вистачить пального на {km} км")
+        else:
+            self.fuel -= need
+            print(f"{self.brand}: проїхали {km} км, залишилось {self.fuel:.1f} л")
+
+car = Car("Skoda", 20)
+car.drive(100)
+car.drive(150)
+car.drive(50)
 
