@@ -314,3 +314,27 @@ class Car:
 engine = Engine(150)
 car = Car("Toyota", engine)
 print(f"{car.brand}: {car.engine.power} к.с.")
+
+class Book:
+    def __init__(self, title):
+        self.title = title
+class Shelf:
+    def __init__(self):
+        self.books = []
+
+    def add(self, book):
+        self.books.append(book)
+
+    def count(self):
+        return len(self.books)
+
+    def show(self):
+        for book in self.books:
+            print("-", book.title)
+
+shelf = Shelf()
+shelf.add(Book("Кобзар"))
+shelf.add(Book("Тигролови"))
+shelf.add(Book("Енеїда"))
+print("На полиці:", shelf.count())
+shelf.show()
