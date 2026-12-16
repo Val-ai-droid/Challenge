@@ -362,3 +362,31 @@ order = Order()
 order.add(Item("Піца", 180, 2))
 order.add(Item("Сік", 45, 3))
 print("До сплати:", order.total(), "грн")
+
+class Student:
+    def __init__(self, name, score):
+        self.name = name
+        self.score = score
+
+class Group:
+    def __init__(self, title):
+        self.title = title
+        self.students = []
+
+    def add(self, student):
+        self.students.append(student)
+
+    def average(self):
+        s = 0
+        for st in self.students:
+            s += st.score
+        return s / len(self.students)
+
+    def best(self):
+        return max(self.students, key=lambda st: st.score)
+
+g = Group("10-Б")
+g.add(Student("Оля", 9))
+g.add(Student("Тарас", 8))
+g.add(Student("Ніна", 11.5))
+print(f"{g.title}: середній {g.average()}, найкращий {g.best().name}")
