@@ -268,3 +268,14 @@ class Product:
 
 print(Product("Молоко", 42.5))
 
+class Clock:
+    def __init__(self, hours, minutes):
+        self.hours = hours
+        self.minutes = minutes
+
+    def __str__(self):
+        return f"{self.hours:02d}:{self.minutes:02d}"
+
+print(Clock(9, 5))
+print(Clock(18, 30))
+
