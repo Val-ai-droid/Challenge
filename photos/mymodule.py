@@ -200,3 +200,14 @@ class Pizza:
 Pizza("Маргарита", 180).show()
 Pizza("Пепероні", 230).show()
 
+class Dog:
+    count = 0
+
+    def __init__(self, name):
+        self.name = name
+        Dog.count += 1
+
+Dog("Рекс")
+Dog("Бім")
+Dog("Сірко")
+print("Собак:", Dog.count)
