@@ -506,4 +506,29 @@ w.add(45)
 w.add(80)
 print(w)
 
+class Warehouse:
+    def __init__(self):
+        self.items = {}
+
+    def add(self, name, qty):
+        self.items[name] = self.items.get(name, 0) + qty
+
+    def take(self, name, qty):
+        have = self.items.get(name, 0)
+        if qty > have:
+            print(f"Не вистачає: {name} (є {have})")
+        else:
+            self.items[name] = have - qty
+
+    def report(self):
+        for name, qty in self.items.items():
+            print(f"{name}: {qty}")
+
+w = Warehouse()
+w.add("цвяхи", 100)
+w.add("фарба", 12)
+w.take("цвяхи", 50)
+w.take("цвяхи", 70)
+w.add("фарба", 3)
+w.report()
 
