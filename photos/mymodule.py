@@ -441,3 +441,12 @@ bank.put(25)
 bank.put(5)
 print(f"У скарбничці {bank.total} грн")
 
+class Movie:
+    def __init__(self, title, year):
+        self.title = title
+        self.year = year
+
+    def __str__(self):
+        return f"{self.title} ({self.year})"
+
+print(Movie("Мавка. Лісова пісня", 2023))
