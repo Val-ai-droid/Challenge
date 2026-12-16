@@ -232,3 +232,17 @@ b = Bus()
 a.wheels = 8
 Bus.wheels = 4
 print(a.wheels, b.wheels)
+
+class Basket:
+    def __init__(self):
+        self.items = []
+
+    def add(self, item):
+        self.items.append(item)
+
+a = Basket()
+b = Basket()
+a.add("хліб")
+b.add("сир")
+print(a.items)
+print(b.items)
