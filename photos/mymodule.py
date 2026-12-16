@@ -589,4 +589,50 @@ Employee.raise_percent = 15
 for e in staff:
     e.apply_raise()
     print(e.name, e.salary)
-    
+
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def __str__(self):
+        return f"{self.name} — {self.price} грн"
+
+class Cart:
+    codes = {"SALE10": 10, "VIP20": 20}
+
+    def __init__(self):
+        self.items = []
+        self.discount = 0
+
+    def add(self, product, qty=1):
+        self.items.append((product, qty))
+
+    def apply_code(self, code):
+        if code in Cart.codes:
+            self.discount = Cart.codes[code]
+            print(f"Код {code}: знижка {self.discount}%")
+        else:
+            print(f"Код {code} не діє")
+
+    def total(self):
+        s = 0
+        for product, qty in self.items:
+            s += product.price * qty
+        return s * (100 - self.discount) / 100
+
+    def __str__(self):
+        lines = []
+        for product, qty in self.items:
+            lines.append(f"{product} x {qty}")
+        lines.append(f"До сплати: {self.total():.2f} грн")
+        return "\n".join(lines)
+
+cart = Cart()
+cart.add(Product("Чай", 89), 2)
+cart.add(Product("Печиво", 54))
+cart.apply_code("FREE")
+cart.apply_code("SALE10")
+print(cart)
+
+
