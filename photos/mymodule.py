@@ -187,3 +187,16 @@ students = [
 best = max(students, key=lambda s: s.average())
 print(f"Найкращий: {best.name} ({best.average()})")
 
+class Pizza:
+    currency = "грн"
+
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def show(self):
+        print(f"{self.name}: {self.price} {self.currency}")
+
+Pizza("Маргарита", 180).show()
+Pizza("Пепероні", 230).show()
+
