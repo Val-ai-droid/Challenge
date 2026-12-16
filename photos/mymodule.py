@@ -490,4 +490,20 @@ for amount in [100, -5, 500, 150]:
         print(f"Знято {amount} грн, залишок {acc.balance} грн")
     except ValueError as e:
         print("Помилка:", e)
-        
+
+class Stopwatch:
+    def __init__(self):
+        self.seconds = 0
+
+    def add(self, seconds):
+        self.seconds += seconds
+
+    def __str__(self):
+        return f"{self.seconds // 60:02d}:{self.seconds % 60:02d}"
+
+w = Stopwatch()
+w.add(45)
+w.add(80)
+print(w)
+
+
