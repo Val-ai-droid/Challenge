@@ -427,3 +427,17 @@ class Square:
 
 sq = Square(5)
 print(sq.area(), sq.perimeter())
+
+class PiggyBank:
+    def __init__(self):
+        self.total = 0
+
+    def put(self, coins):
+        self.total += coins
+
+bank = PiggyBank()
+bank.put(10)
+bank.put(25)
+bank.put(5)
+print(f"У скарбничці {bank.total} грн")
+
