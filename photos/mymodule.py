@@ -635,4 +635,48 @@ cart.apply_code("FREE")
 cart.apply_code("SALE10")
 print(cart)
 
+class Book:
+    def __init__(self, title, author):
+        self.title = title
+        self.author = author
+        self.available = True
+
+    def __str__(self):
+        status = "є" if self.available else "видана"
+        return f"«{self.title}» ({self.author}) — {status}"
+
+class Library:
+    def __init__(self):
+        self.books = []
+
+    def add(self, book):
+        self.books.append(book)
+
+    def find(self, title):
+        for book in self.books:
+            if book.title == title:
+                return book
+        return None
+
+    def take(self, title):
+        book = self.find(title)
+        if book is None:
+            print(f"Книги «{title}» немає в каталозі")
+        elif not book.available:
+            print(f"«{title}» уже видана")
+        else:
+            book.available = False
+            print(f"Ви взяли «{title}»")
+
+    def show(self):
+        for book in self.books:
+            print(book)
+
+lib = Library()
+lib.add(Book("Кобзар", "Шевченко"))
+lib.add(Book("Енеїда", "Котляревський"))
+lib.take("Енеїда")
+lib.take("Енеїда")
+lib.take("Гаррі Поттер")
+lib.show()
 
