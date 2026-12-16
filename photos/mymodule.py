@@ -711,3 +711,40 @@ g.add(Student("Ніна", [12, 12, 11]))
 g.report()
 print("Найкраща:", g.best().name)
 
+class Task:
+    def __init__(self, title):
+        self.title = title
+        self.done = False
+
+    def __str__(self):
+        mark = "x" if self.done else " "
+        return f"[{mark}] {self.title}"
+
+class TodoList:
+    def __init__(self):
+        self.tasks = []
+
+    def add(self, title):
+        self.tasks.append(Task(title))
+
+    def complete(self, number):
+        if 1 <= number <= len(self.tasks):
+            self.tasks[number - 1].done = True
+        else:
+            print(f"Немає задачі №{number}")
+
+    def show(self):
+        left = 0
+        for i, t in enumerate(self.tasks, start=1):
+            print(f"{i}. {t}")
+            if not t.done:
+                left += 1
+        print("Залишилось:", left)
+
+todo = TodoList()
+todo.add("Купити хліб")
+todo.add("Вивчити класи")
+todo.add("Погуляти з собакою")
+todo.complete(2)
+todo.complete(7)
+todo.show()
