@@ -680,3 +680,34 @@ lib.take("Енеїда")
 lib.take("Гаррі Поттер")
 lib.show()
 
+class Student:
+    def __init__(self, name, grades):
+        self.name = name
+        self.grades = grades
+
+    def average(self):
+        return sum(self.grades) / len(self.grades)
+
+class Group:
+    def __init__(self, title):
+        self.title = title
+        self.students = []
+
+    def add(self, student):
+        self.students.append(student)
+
+    def best(self):
+        return max(self.students, key=lambda s: s.average())
+
+    def report(self):
+        print(f"Група {self.title}:")
+        for s in sorted(self.students, key=lambda s: s.average(), reverse=True):
+            print(f"  {s.name}: {s.average():.1f}")
+
+g = Group("10-А")
+g.add(Student("Оля", [10, 11, 12]))
+g.add(Student("Тарас", [7, 9, 8]))
+g.add(Student("Ніна", [12, 12, 11]))
+g.report()
+print("Найкраща:", g.best().name)
+
