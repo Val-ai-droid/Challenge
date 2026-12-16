@@ -258,3 +258,13 @@ class Dog:
 rex = Dog("Рекс", 3)
 print(rex)
 
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def __str__(self):
+        return f"{self.name} — {self.price:.2f} грн"
+
+print(Product("Молоко", 42.5))
+
