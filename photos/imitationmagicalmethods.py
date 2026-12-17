@@ -118,5 +118,18 @@ class Cat(Pet):
 c = Cat("Мурка", 2, "сіра")
 print(c.name, c.age, c.color)
 
+class Customer:
+    def __init__(self, name):
+        self.name = name
+
+    def price(self, amount):
+        return amount
+
+class VipCustomer(Customer):
+    def price(self, amount):
+        return super().price(amount) * 0.85
+
+print(Customer("Оля").price(1000))
+print(VipCustomer("Ігор").price(1000))
 
 
