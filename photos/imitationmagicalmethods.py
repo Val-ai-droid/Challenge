@@ -157,4 +157,16 @@ class CardPayment:
 
 for method in [CashPayment(), CardPayment()]:
     method.pay(250)
-    
+
+
+class Vehicle:
+    pass
+
+class Car(Vehicle):
+    pass
+
+car = Car()
+print(isinstance(car, Car))
+print(isinstance(car, Vehicle))
+print(isinstance(car, str))
+print(isinstance("car", str))
