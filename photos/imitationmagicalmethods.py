@@ -87,3 +87,22 @@ class Student(Person):
 
 s = Student("Оля", 15, 9)
 print(f"{s.name}, {s.age} р., {s.grade} клас")
+class Person:
+    def __init__(self, name):
+        self.name = name
+
+    def info(self):
+        return f"Ім'я: {self.name}"
+
+class Teacher(Person):
+    def __init__(self, name, subject):
+        super().__init__(name)
+        self.subject = subject
+
+    def info(self):
+        return super().info() + f", предмет: {self.subject}"
+
+print(Person("Ірина").info())
+print(Teacher("Ірина", "історія").info())
+
+
