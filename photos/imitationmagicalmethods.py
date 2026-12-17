@@ -12,3 +12,25 @@ class Student(Person):
 olia = Student("Оля")
 olia.greet()
 olia.study("математику")
+
+class Device:
+    def __init__(self, name):
+        self.name = name
+
+    def turn_on(self):
+        print(f"{self.name}: увімкнено")
+
+class Phone(Device):
+    def call(self, number):
+        print(f"{self.name}: дзвоню на {number}")
+
+class Laptop(Device):
+    def code(self):
+        print(f"{self.name}: пишу код на Python")
+
+phone = Phone("Телефон")
+laptop = Laptop("Ноутбук")
+phone.turn_on()
+phone.call("0501234567")
+laptop.turn_on()
+laptop.code()
