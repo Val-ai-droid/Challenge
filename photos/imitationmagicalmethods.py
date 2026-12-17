@@ -47,3 +47,18 @@ class B(A):
 A().hello()
 B().hello()
 
+class WrongAge(Exception):
+    pass
+
+def check_age(age):
+    if not 0 <= age <= 120:
+        raise WrongAge(f"Неможливий вік: {age}")
+    print("Вік", age, "— ок")
+
+for age in [25, -3, 200]:
+    try:
+        check_age(age)
+    except WrongAge as e:
+        print("Помилка:", e)
+
+        
