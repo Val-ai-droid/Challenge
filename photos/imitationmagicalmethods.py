@@ -34,3 +34,16 @@ phone.turn_on()
 phone.call("0501234567")
 laptop.turn_on()
 laptop.code()
+
+class A:
+    sound = "а-а"
+
+    def hello(self):
+        print("Привіт від A:", self.sound)
+
+class B(A):
+    sound = "бе-бе"
+
+A().hello()
+B().hello()
+
