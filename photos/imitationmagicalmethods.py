@@ -147,5 +147,14 @@ class Cow:
 for animal in [Cat(), Dog(), Cow()]:
     print(animal.speak())
 
-    
+class CashPayment:
+    def pay(self, amount):
+        print(f"Готівкою: {amount} грн")
 
+class CardPayment:
+    def pay(self, amount):
+        print(f"Карткою: {amount} грн (комісія {amount / 100} грн)")
+
+for method in [CashPayment(), CardPayment()]:
+    method.pay(250)
+    
