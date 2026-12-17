@@ -233,3 +233,27 @@ p1 = Person("Леся", "Українка")
 print(p1.full_name)
 p1.first = "Лариса"
 print(p1.full_name)
+
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    @property
+    def price(self):
+        return self._price
+
+    @price.setter
+    def price(self, value):
+        if value <= 0:
+            raise ValueError("Ціна має бути більшою за 0")
+        self._price = value
+
+pen = Product("Ручка", 20)
+for new_price in [50, -10]:
+    try:
+        pen.price = new_price
+        print("Нова ціна:", pen.price)
+    except ValueError as e:
+        print("Помилка:", e)
+print("Залишилась ціна:", pen.price)
