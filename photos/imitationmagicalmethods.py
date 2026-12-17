@@ -105,4 +105,18 @@ class Teacher(Person):
 print(Person("Ірина").info())
 print(Teacher("Ірина", "історія").info())
 
+class Pet:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+class Cat(Pet):
+    def __init__(self, name, age, color):
+        super().__init__(name, age)
+        self.color = color
+
+c = Cat("Мурка", 2, "сіра")
+print(c.name, c.age, c.color)
+
+
 
