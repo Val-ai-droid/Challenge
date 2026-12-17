@@ -219,3 +219,17 @@ class Circle:
 
 c = Circle(2)
 print(c.diameter, c.area)
+
+class Person:
+    def __init__(self, first, last):
+        self.first = first
+        self.last = last
+
+    @property
+    def full_name(self):
+        return f"{self.first} {self.last}"
+
+p1 = Person("Леся", "Українка")
+print(p1.full_name)
+p1.first = "Лариса"
+print(p1.full_name)
