@@ -183,3 +183,22 @@ def count_types(items):
     print(f"рядків: {strings}, чисел: {numbers}, інше: {other}")
 
 count_types([1, "a", 2.5, None, "b", True, [3]])
+
+class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def bonus(self):
+        return self.salary * 0.1
+
+class Manager(Employee):
+    def bonus(self):
+        return super().bonus() + 2000
+
+staff = [Employee("Оля", 20000), Employee("Тарас", 30000), Manager("Ігор", 40000)]
+total = 0
+for person in staff:
+    print(person.name, person.bonus())
+    total += person.bonus()
+print("Разом бонусів:", total)
