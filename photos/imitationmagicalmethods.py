@@ -132,4 +132,20 @@ class VipCustomer(Customer):
 print(Customer("Оля").price(1000))
 print(VipCustomer("Ігор").price(1000))
 
+class Cat:
+    def speak(self):
+        return "Мяу"
+
+class Dog:
+    def speak(self):
+        return "Гав"
+
+class Cow:
+    def speak(self):
+        return "Му"
+
+for animal in [Cat(), Dog(), Cow()]:
+    print(animal.speak())
+
+    
 
