@@ -202,3 +202,20 @@ for person in staff:
     print(person.name, person.bonus())
     total += person.bonus()
 print("Разом бонусів:", total)
+
+import math
+
+class Circle:
+    def __init__(self, r):
+        self.r = r
+
+    @property
+    def diameter(self):
+        return self.r * 2
+
+    @property
+    def area(self):
+        return round(math.pi * self.r ** 2, 2)
+
+c = Circle(2)
+print(c.diameter, c.area)
