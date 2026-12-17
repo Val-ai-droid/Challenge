@@ -61,4 +61,16 @@ for age in [25, -3, 200]:
     except WrongAge as e:
         print("Помилка:", e)
 
-        
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        print(f"{self.name} видає звук")
+
+class Bird(Animal):
+    def speak(self):
+        print(f"{self.name}: Цвірінь!")
+
+Animal("Їжак").speak()
+Bird("Кеша").speak()
