@@ -170,3 +170,16 @@ print(isinstance(car, Car))
 print(isinstance(car, Vehicle))
 print(isinstance(car, str))
 print(isinstance("car", str))
+
+def count_types(items):
+    strings = numbers = other = 0
+    for x in items:
+        if isinstance(x, str):
+            strings += 1
+        elif isinstance(x, (int, float)) and not isinstance(x, bool):
+            numbers += 1
+        else:
+            other += 1
+    print(f"рядків: {strings}, чисел: {numbers}, інше: {other}")
+
+count_types([1, "a", 2.5, None, "b", True, [3]])
