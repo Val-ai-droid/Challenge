@@ -333,3 +333,16 @@ class Money:
 print(Money(100, "грн") == Money(100, "грн"))
 print(Money(100, "грн") == Money(100, "USD"))
 print(Money(100, "грн") == Money(50, "грн"))
+
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def __lt__(self, other):
+        return self.price < other.price
+
+goods = [Product("Кава", 289), Product("Хліб", 32), Product("Сир", 145)]
+for pr in sorted(goods):
+    print(pr.name, pr.price)
+print("Найдорожчий:", max(goods).name)
