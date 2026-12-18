@@ -346,3 +346,24 @@ goods = [Product("Кава", 289), Product("Хліб", 32), Product("Сир", 14
 for pr in sorted(goods):
     print(pr.name, pr.price)
 print("Найдорожчий:", max(goods).name)
+
+class Time:
+    def __init__(self, hours, minutes):
+        self.hours = hours
+        self.minutes = minutes
+
+    def total(self):
+        return self.hours * 60 + self.minutes
+
+    def __repr__(self):
+        return f"{self.hours:02d}:{self.minutes:02d}"
+
+    def __eq__(self, other):
+        return self.total() == other.total()
+
+    def __lt__(self, other):
+        return self.total() < other.total()
+
+schedule = [Time(14, 30), Time(9, 5), Time(11, 0)]
+print(sorted(schedule))
+print(Time(9, 5) in schedule)
