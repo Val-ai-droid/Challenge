@@ -321,3 +321,15 @@ class Book:
         return f"Book('{self.title}')"
 
 print([Book("Кобзар"), Book("Енеїда")])
+
+class Money:
+    def __init__(self, amount, currency):
+        self.amount = amount
+        self.currency = currency
+
+    def __eq__(self, other):
+        return self.amount == other.amount and self.currency == other.currency
+
+print(Money(100, "грн") == Money(100, "грн"))
+print(Money(100, "грн") == Money(100, "USD"))
+print(Money(100, "грн") == Money(50, "грн"))
