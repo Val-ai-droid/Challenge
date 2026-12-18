@@ -367,3 +367,13 @@ class Time:
 schedule = [Time(14, 30), Time(9, 5), Time(11, 0)]
 print(sorted(schedule))
 print(Time(9, 5) in schedule)
+
+class Library:
+    def __init__(self, books):
+        self.books = books
+
+    def __len__(self):
+        return len(self.books)
+
+lib = Library(["Кобзар", "Енеїда", "Захар Беркут"])
+print(f"У бібліотеці {len(lib)} книжки")
