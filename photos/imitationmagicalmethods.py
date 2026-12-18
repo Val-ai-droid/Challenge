@@ -283,3 +283,32 @@ try:
     t.celsius = -300
 except ValueError as e:
     print("Помилка:", e)
+
+class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self._balance = balance
+
+    @property
+    def balance(self):
+        return self._balance
+
+    def deposit(self, amount):
+        self._balance += amount
+
+    def withdraw(self, amount):
+        if amount > self._balance:
+            raise ValueError("Недостатньо коштів")
+        self._balance -= amount
+
+acc = BankAccount("Оля", 300)
+acc.deposit(200)
+try:
+    acc.withdraw(1000)
+except ValueError as e:
+    print("Помилка:", e)
+try:
+    acc.balance = 10 ** 6
+except AttributeError:
+    print("Баланс напряму змінювати не можна")
+print("Баланс:", acc.balance)
