@@ -312,3 +312,12 @@ try:
 except AttributeError:
     print("Баланс напряму змінювати не можна")
 print("Баланс:", acc.balance)
+
+class Book:
+    def __init__(self, title):
+        self.title = title
+
+    def __repr__(self):
+        return f"Book('{self.title}')"
+
+print([Book("Кобзар"), Book("Енеїда")])
