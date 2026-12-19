@@ -425,4 +425,23 @@ s = Vector(1, 2) + Vector(3, 4)
 print(s)
 print(s == Vector(4, 6))
 
+class Team:
+    def __init__(self, name, players):
+        self.name = name
+        self.players = players
 
+    def __len__(self):
+        return len(self.players)
+
+    def __contains__(self, player):
+        return player in self.players
+
+    def __add__(self, other):
+        return Team(f"{self.name} + {other.name}", self.players + other.players)
+
+a = Team("Червоні", ["Оля", "Тарас"])
+b = Team("Сині", ["Ніна", "Ігор", "Петро"])
+united = a + b
+print(united.name, len(united))
+print("Ігор" in united, "Марко" in united)
+print(len(a), len(b))
