@@ -445,3 +445,4 @@ united = a + b
 print(united.name, len(united))
 print("Ігор" in united, "Марко" in united)
 print(len(a), len(b))
+
