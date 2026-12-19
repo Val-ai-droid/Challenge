@@ -497,3 +497,28 @@ class Rectangle:
 
 print(Rectangle.square(6).area())
 print(Rectangle(3, 4).area())
+
+class Grade:
+    def __init__(self, subject, score):
+        self.subject = subject
+        self.score = score
+
+    @staticmethod
+    def is_valid(score):
+        return 1 <= score <= 12
+
+    @classmethod
+    def from_string(cls, text):
+        subject, score = text.split(":")
+        score = int(score)
+        if not cls.is_valid(score):
+            raise ValueError(f"Неможливий бал: {score}")
+        return cls(subject, score)
+
+for line in ["Математика:11", "Фізика:15"]:
+    try:
+        g = Grade.from_string(line)
+        print(g.subject, g.score)
+    except ValueError as e:
+        print("Помилка:", e)
+        
