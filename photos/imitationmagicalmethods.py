@@ -446,3 +446,15 @@ print(united.name, len(united))
 print("Ігор" in united, "Марко" in united)
 print(len(a), len(b))
 
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    @classmethod
+    def from_string(cls, text):
+        x, y = text.split(",")
+        return cls(int(x), int(y))
+
+pt = Point.from_string("3,4")
+print(pt.x, pt.y)
