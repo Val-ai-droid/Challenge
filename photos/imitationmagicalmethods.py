@@ -482,3 +482,18 @@ class Converter:
 
 print(Converter.km_to_miles(42.195))
 print(Converter.kg_to_lb(70))
+
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    @classmethod
+    def square(cls, side):
+        return cls(side, side)
+
+    def area(self):
+        return self.width * self.height
+
+print(Rectangle.square(6).area())
+print(Rectangle(3, 4).area())
