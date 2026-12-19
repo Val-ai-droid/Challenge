@@ -377,3 +377,20 @@ class Library:
 
 lib = Library(["Кобзар", "Енеїда", "Захар Беркут"])
 print(f"У бібліотеці {len(lib)} книжки")
+
+class ShoppingList:
+    def __init__(self):
+        self.items = []
+
+    def add(self, item):
+        self.items.append(item)
+
+    def __contains__(self, item):
+        return item in self.items
+
+sl = ShoppingList()
+sl.add("молоко")
+sl.add("яйця")
+print("яйця" in sl)
+print("борошно" in sl)
+
