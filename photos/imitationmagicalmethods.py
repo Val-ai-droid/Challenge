@@ -458,3 +458,15 @@ class Point:
 
 pt = Point.from_string("3,4")
 print(pt.x, pt.y)
+
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    @classmethod
+    def from_dict(cls, d):
+        return cls(d["name"], d["price"])
+
+tea = Product.from_dict({"name": "Чай", "price": 89})
+print(tea.name, tea.price)
