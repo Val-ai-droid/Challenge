@@ -394,3 +394,17 @@ sl.add("яйця")
 print("яйця" in sl)
 print("борошно" in sl)
 
+class Distance:
+    def __init__(self, km):
+        self.km = km
+
+    def __add__(self, other):
+        return Distance(self.km + other.km)
+
+    def __str__(self):
+        return f"{self.km} км"
+
+route = Distance(3.5) + Distance(7) + Distance(2)
+print("Маршрут:", route)
+
+
