@@ -470,3 +470,15 @@ class Product:
 
 tea = Product.from_dict({"name": "Чай", "price": 89})
 print(tea.name, tea.price)
+
+class Converter:
+    @staticmethod
+    def km_to_miles(km):
+        return round(km * 0.621371, 2)
+
+    @staticmethod
+    def kg_to_lb(kg):
+        return round(kg * 2.20462, 2)
+
+print(Converter.km_to_miles(42.195))
+print(Converter.kg_to_lb(70))
