@@ -521,4 +521,13 @@ for line in ["Математика:11", "Фізика:15"]:
         print(g.subject, g.score)
     except ValueError as e:
         print("Помилка:", e)
-        
+
+from dataclasses import dataclass
+
+@dataclass
+class Book:
+    title: str
+    author: str
+    year: int
+
+print(Book("Кобзар", "Шевченко", 1840))
