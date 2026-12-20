@@ -606,3 +606,19 @@ Boat("Чайка").move()
 
 for x in [5, "кіт", 2.5, [1, 2], None]:
     print(type(x).__name__, isinstance(x, str))
+
+class Bookshelf:
+    def __init__(self):
+        self.books = []
+
+    def add(self, title):
+        self.books.append(title)
+
+    def __len__(self):
+        return len(self.books)
+
+shelf = Bookshelf()
+shelf.add("Тигролови")
+shelf.add("Маруся Чурай")
+print(len(shelf))
+
