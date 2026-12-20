@@ -587,3 +587,19 @@ scores = [Score(120, "Оля"), Score(340, "Тарас"), Score(95, "Ніна"),
 for place, s in enumerate(sorted(scores, reverse=True), start=1):
     print(f"{place}. {s.player} — {s.points}")
 
+class Vehicle:
+    def __init__(self, name):
+        self.name = name
+
+    def move(self):
+        print(f"{self.name} їде")
+
+class Car(Vehicle):
+    pass
+
+class Boat(Vehicle):
+    def move(self):
+        print(f"Човен «{self.name}» пливе")
+
+Car("Skoda").move()
+Boat("Чайка").move()
