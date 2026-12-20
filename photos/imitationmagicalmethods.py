@@ -556,3 +556,22 @@ class Color:
 red = Color(255, 0, 0)
 print(red == Color(255, 0, 0))
 print(red == Color(0, 0, 255))
+
+from dataclasses import dataclass, field
+
+@dataclass
+class Student:
+    name: str
+    grades: list = field(default_factory=list)
+
+    def add(self, grade):
+        self.grades.append(grade)
+
+    def average(self):
+        return sum(self.grades) / len(self.grades)
+
+s = Student("Ніна")
+for g in [9, 11, 10]:
+    s.add(g)
+print(s)
+print(s.average())
