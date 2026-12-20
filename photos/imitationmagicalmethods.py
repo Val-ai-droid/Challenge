@@ -622,3 +622,14 @@ shelf.add("Тигролови")
 shelf.add("Маруся Чурай")
 print(len(shelf))
 
+from dataclasses import dataclass
+
+@dataclass
+class City:
+    name: str
+    region: str
+
+a = City("Умань", "Черкаська")
+print(a)
+print(a == City("Умань", "Черкаська"))
+
