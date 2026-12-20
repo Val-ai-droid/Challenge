@@ -603,3 +603,6 @@ class Boat(Vehicle):
 
 Car("Skoda").move()
 Boat("Чайка").move()
+
+for x in [5, "кіт", 2.5, [1, 2], None]:
+    print(type(x).__name__, isinstance(x, str))
