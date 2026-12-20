@@ -531,3 +531,17 @@ class Book:
     year: int
 
 print(Book("Кобзар", "Шевченко", 1840))
+
+from dataclasses import dataclass
+
+@dataclass
+class Item:
+    name: str
+    price: int
+    qty: int = 1
+
+    def total(self):
+        return self.price * self.qty
+
+print(Item("Зошит", 25).total(), Item("Ручка", 18, 4).total())
+
