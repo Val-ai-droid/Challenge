@@ -575,3 +575,15 @@ for g in [9, 11, 10]:
     s.add(g)
 print(s)
 print(s.average())
+
+from dataclasses import dataclass
+
+@dataclass(order=True)
+class Score:
+    points: int
+    player: str
+
+scores = [Score(120, "Оля"), Score(340, "Тарас"), Score(95, "Ніна"), Score(210, "Ігор")]
+for place, s in enumerate(sorted(scores, reverse=True), start=1):
+    print(f"{place}. {s.player} — {s.points}")
+
