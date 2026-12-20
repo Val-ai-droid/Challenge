@@ -545,3 +545,14 @@ class Item:
 
 print(Item("Зошит", 25).total(), Item("Ручка", 18, 4).total())
 
+from dataclasses import dataclass
+
+@dataclass
+class Color:
+    r: int
+    g: int
+    b: int
+
+red = Color(255, 0, 0)
+print(red == Color(255, 0, 0))
+print(red == Color(0, 0, 255))
