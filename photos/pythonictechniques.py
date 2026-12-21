@@ -107,3 +107,10 @@ def week():
 days = week()
 print(next(days))
 print(next(days))   
+
+def prices_with_vat(prices):
+    for p in prices:
+        yield round(p * 1.2, 2)
+
+
+print(round(sum(prices_with_vat([100, 49.99, 250])), 2))
