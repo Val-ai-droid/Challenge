@@ -715,4 +715,32 @@ try:
     print(Money(100, "грн") + Money(10, "USD"))
 except ValueError as e:
     print("Помилка:", e)
-    
+
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+        self.discount = 0
+
+    @property
+    def discount(self):
+        return self._discount
+
+    @discount.setter
+    def discount(self, value):
+        if not 0 <= value <= 90:
+            raise ValueError("Знижка має бути від 0 до 90%")
+        self._discount = value
+
+    @property
+    def final_price(self):
+        return self.price * (100 - self._discount) / 100
+
+boots = Product("Черевики", 2400)
+boots.discount = 25
+print(boots.final_price)
+try:
+    boots.discount = 95
+except ValueError as e:
+    print("Помилка:", e)
+print(boots.discount, boots.final_price)
