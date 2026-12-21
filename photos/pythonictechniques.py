@@ -64,3 +64,9 @@ print(sorted(words, key=lambda w: (len(w), w)))
 
 items = [("олівець", 15), ("зошит", 32), ("ручка", 25)]
 print(max(items, key=lambda item: item[1])[0])
+
+queue = ["Оля", "Петро", "Іра", "Макс"]
+current, *waiting = queue
+print("Заходить:", current)
+print("Чекають:", waiting)
+
