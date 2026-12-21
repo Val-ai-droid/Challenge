@@ -33,4 +33,8 @@ print(sum(g))
 shopping = ["молоко", "яйця", "хліб"]
 for i, item in enumerate(shopping, start=1):
     print(f"{i}) {item}")
-    
+
+names = ["Оля", "Тарас"]
+phones = ["093-111-22-33", "067-444-55-66"]
+for name, phone in zip(names, phones):
+    print(f"{name}: {phone}")
