@@ -17,3 +17,6 @@ print(["парне" if n % 2 == 0 else n for n in range(1, 7)])
 
 grades = [[10, 12], [8, 9, 11], [12]]
 print([g for subject in grades for g in subject])
+
+cart = {"хліб": (32, 2), "сир": (145, 1), "молоко": (42, 3)}
+print(sum(price * qty for price, qty in cart.values()))
