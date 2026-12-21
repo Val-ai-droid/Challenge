@@ -692,3 +692,27 @@ for e in staff:
     total += e.salary()
 print("Фонд:", total, "грн")
 
+class Money:
+    def __init__(self, amount, currency):
+        self.amount = amount
+        self.currency = currency
+
+    def __add__(self, other):
+        if self.currency != other.currency:
+            raise ValueError(f"Не можна додати {self.currency} і {other.currency}")
+        return Money(self.amount + other.amount, self.currency)
+
+    def __eq__(self, other):
+        return self.amount == other.amount and self.currency == other.currency
+
+    def __repr__(self):
+        return f"{self.amount} {self.currency}"
+
+total = Money(100, "грн") + Money(50, "грн")
+print(total)
+print(total == Money(150, "грн"))
+try:
+    print(Money(100, "грн") + Money(10, "USD"))
+except ValueError as e:
+    print("Помилка:", e)
+    
