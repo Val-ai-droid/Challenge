@@ -77,3 +77,8 @@ team_a = ["Оля", "Іра"]
 team_b = ["Тарас"]
 print([*team_a, "Макс", *team_b])
 
+lines = ["Оля 7 9 10", "Петро 5 8"]
+for line in lines:
+    name, *scores = line.split()
+    print(name, sum(int(s) for s in scores))
+
