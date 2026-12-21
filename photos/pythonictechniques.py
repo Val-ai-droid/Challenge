@@ -90,3 +90,11 @@ def evens(limit):
 
 
 print(list(evens(10)))
+
+def repeat_word(word, times):
+    for _ in range(times):
+        yield word
+
+
+for w in repeat_word("Слава", 3):
+    print(w)
