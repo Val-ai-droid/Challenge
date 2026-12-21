@@ -813,6 +813,49 @@ for acc in accounts:
     acc.month_end()
     print(acc)
 
+from dataclasses import dataclass
+
+@dataclass
+class Product:
+    name: str
+    price: float
+
+class Cart:
+    def __init__(self, products=None):
+        self.products = products if products is not None else []
+
+    def add(self, product):
+        self.products.append(product)
+
+    def __len__(self):
+        return len(self.products)
+
+    def __contains__(self, name):
+        for pr in self.products:
+            if pr.name == name:
+                return True
+        return False
+
+    def __add__(self, other):
+        return Cart(self.products + other.products)
+
+    def total(self):
+        s = 0
+        for pr in self.products:
+            s += pr.price
+        return s
+
+olia = Cart()
+olia.add(Product("Чипси", 52))
+olia.add(Product("Сік", 45))
+taras = Cart()
+taras.add(Product("Піца", 189))
+party = olia + taras
+print("Товарів:", len(party))
+print("Піца" in party, "Торт" in party)
+print("Разом:", party.total(), "грн")
+print(len(olia), len(taras))
+
 
 
 
