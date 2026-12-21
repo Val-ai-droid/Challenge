@@ -47,3 +47,7 @@ print("Найтепліше:", max(weather, key=weather.get))
 orders = [350, 1200, 80, 990]
 print(any(o > 1000 for o in orders))
 print(all(o > 50 for o in orders))
+
+answers = ["a", "c", "b", "d"]
+key = ["a", "b", "b", "d"]
+print("Правильних:", sum(a == k for a, k in zip(answers, key)))
