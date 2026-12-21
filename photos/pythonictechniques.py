@@ -6,3 +6,6 @@ print([round(c * 9 / 5 + 32, 1) for c in celsius])
 cities = ["Київ", "Ужгород", "Львів", "Чернігів", "Суми"]
 print([c for c in cities if len(c) > 5])
 
+prices = {"ноутбук": 32000, "мишка": 450, "монітор": 7800, "кабель": 120}
+sale = {item: round(p * 0.85) for item, p in prices.items() if p > 1000}
+print(sale)
