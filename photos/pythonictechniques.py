@@ -25,3 +25,7 @@ print([(r, c) for r in range(2) for c in range(3)])
 
 m = [[1, 2, 3], [4, 5, 6]]
 print([[row[i] for row in m] for i in range(3)])
+
+g = (n for n in range(3))
+print(sum(g))
+print(sum(g))
