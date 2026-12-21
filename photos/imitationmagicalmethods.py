@@ -669,3 +669,26 @@ for s in shapes:
     total += s.area()
 print("Разом:", round(total, 2))
 
+class Employee:
+    def __init__(self, name, rate):
+        self.name = name
+        self.rate = rate
+
+    def salary(self):
+        return self.rate
+
+class Manager(Employee):
+    def salary(self):
+        return super().salary() + 5000
+
+class Intern(Employee):
+    def salary(self):
+        return self.rate // 2
+
+staff = [Employee("Оля", 25000), Manager("Ігор", 30000), Intern("Марко", 16000)]
+total = 0
+for e in staff:
+    print(f"{e.name}: {e.salary()} грн")
+    total += e.salary()
+print("Фонд:", total, "грн")
+
