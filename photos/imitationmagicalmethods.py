@@ -765,5 +765,19 @@ for m in movies:
     if m.rating >= 8:
         print(m)
 
-        
+from dataclasses import dataclass
+
+@dataclass(order=True)
+
+class Pupil:
+    average: float
+    name: str
+
+pupils = [Pupil(9.5, "Оля"), Pupil(11.2, "Ніна"), Pupil(7.8, "Тарас"),
+          Pupil(10.4, "Ігор"), Pupil(8.9, "Марко")]
+top = sorted(pupils, reverse=True)[:3]
+for p in top:
+    print(p.name, p.average)
+
+
 
