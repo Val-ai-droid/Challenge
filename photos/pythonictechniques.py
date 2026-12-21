@@ -29,3 +29,8 @@ print([[row[i] for row in m] for i in range(3)])
 g = (n for n in range(3))
 print(sum(g))
 print(sum(g))
+
+shopping = ["молоко", "яйця", "хліб"]
+for i, item in enumerate(shopping, start=1):
+    print(f"{i}) {item}")
+    
