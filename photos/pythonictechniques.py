@@ -82,3 +82,11 @@ for line in lines:
     name, *scores = line.split()
     print(name, sum(int(s) for s in scores))
 
+def evens(limit):
+    n = 0
+    while n <= limit:
+        yield n
+        n += 2
+
+
+print(list(evens(10)))
