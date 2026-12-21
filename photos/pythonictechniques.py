@@ -114,3 +114,10 @@ def prices_with_vat(prices):
 
 
 print(round(sum(prices_with_vat([100, 49.99, 250])), 2))
+
+def chunks(items, size):
+    for start in range(0, len(items), size):
+        yield items[start:start + size]
+
+
+print(list(chunks([1, 2, 3, 4, 5], 2)))
