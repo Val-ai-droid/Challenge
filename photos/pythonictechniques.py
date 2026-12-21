@@ -61,3 +61,6 @@ print(is_valid("оля!"))
 
 words = ["кіт", "слон", "їжак", "бобер", "лис"]
 print(sorted(words, key=lambda w: (len(w), w)))
+
+items = [("олівець", 15), ("зошит", 32), ("ручка", 25)]
+print(max(items, key=lambda item: item[1])[0])
