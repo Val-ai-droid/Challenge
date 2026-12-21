@@ -13,3 +13,4 @@ print(sale)
 names = ["Оля", "Олег", "Іра", "Ігор", "Тарас"]
 print(sorted({name[0] for name in names}))
 
+print(["парне" if n % 2 == 0 else n for n in range(1, 7)])
