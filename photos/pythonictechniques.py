@@ -121,3 +121,16 @@ def chunks(items, size):
 
 
 print(list(chunks([1, 2, 3, 4, 5], 2)))
+
+def errors(path):
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("ERROR"):
+                yield line.strip()
+
+
+with open("log.txt", "w", encoding="utf-8") as f:
+    f.write("OK вхід\nERROR диск\nOK вихід\nERROR мережа\n")
+
+for e in errors("log.txt"):
+    print(e)
