@@ -98,3 +98,12 @@ def repeat_word(word, times):
 
 for w in repeat_word("Слава", 3):
     print(w)
+
+def week():
+    for day in ["понеділок", "вівторок", "середа", "четвер", "п'ятниця", "субота", "неділя"]:
+        yield day
+
+
+days = week()
+print(next(days))
+print(next(days))   
