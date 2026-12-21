@@ -14,3 +14,6 @@ names = ["Оля", "Олег", "Іра", "Ігор", "Тарас"]
 print(sorted({name[0] for name in names}))
 
 print(["парне" if n % 2 == 0 else n for n in range(1, 7)])
+
+grades = [[10, 12], [8, 9, 11], [12]]
+print([g for subject in grades for g in subject])
