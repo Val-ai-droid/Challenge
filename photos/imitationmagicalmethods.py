@@ -856,6 +856,37 @@ print("Піца" in party, "Торт" in party)
 print("Разом:", party.total(), "грн")
 print(len(olia), len(taras))
 
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        return "..."
+
+class Lion(Animal):
+    def speak(self):
+        return "Рррр!"
+
+class Parrot(Animal):
+    def speak(self):
+        return f"{self.name} хороший!"
+
+class Fish(Animal):
+    pass
+
+zoo = [Lion("Сімба"), Parrot("Кеша"), Fish("Немо"), Lion("Нала"), Parrot("Гоша")]
+counts = {}
+for a in zoo:
+    print(f"{a.name}: {a.speak()}")
+    kind = type(a).__name__
+    counts[kind] = counts.get(kind, 0) + 1
+print(counts)
+birds = 0
+for a in zoo:
+    if isinstance(a, Parrot):
+        birds += 1
+print("Птахів:", birds)
+
 
 
 
