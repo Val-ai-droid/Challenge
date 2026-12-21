@@ -779,5 +779,41 @@ top = sorted(pupils, reverse=True)[:3]
 for p in top:
     print(p.name, p.average)
 
+class Account:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self._balance = balance
+
+    @property
+    def balance(self):
+        return self._balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("Сума має бути додатною")
+        self._balance += amount
+
+    def month_end(self):
+        pass
+
+    def __str__(self):
+        return f"{type(self).__name__} {self.owner}: {self._balance:.2f} грн"
+
+class SavingsAccount(Account):
+    def __init__(self, owner, balance=0, rate=1.5):
+        super().__init__(owner, balance)
+        self.rate = rate
+
+    def month_end(self):
+        self._balance = round(self._balance * (100 + self.rate) / 100, 2)
+
+accounts = [Account("Оля", 1000), SavingsAccount("Тарас", 10000, 2), SavingsAccount("Ніна", 5000)]
+accounts[0].deposit(500)
+for acc in accounts:
+    acc.month_end()
+    print(acc)
+
+
+
 
 
