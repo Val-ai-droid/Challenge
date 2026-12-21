@@ -744,3 +744,26 @@ try:
 except ValueError as e:
     print("Помилка:", e)
 print(boots.discount, boots.final_price)
+
+class Movie:
+    def __init__(self, title, year, rating):
+        self.title = title
+        self.year = year
+        self.rating = rating
+
+    @classmethod
+    def from_string(cls, line):
+        title, year, rating = line.split(";")
+        return cls(title, int(year), float(rating))
+
+    def __str__(self):
+        return f"{self.title} ({self.year}) — {self.rating}"
+
+data = ["Мавка;2023;8.1", "Фільм А;2020;6.4", "Фільм Б;2025;8.7"]
+movies = [Movie.from_string(line) for line in data]
+for m in movies:
+    if m.rating >= 8:
+        print(m)
+
+        
+
