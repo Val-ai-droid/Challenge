@@ -51,3 +51,10 @@ print(all(o > 50 for o in orders))
 answers = ["a", "c", "b", "d"]
 key = ["a", "b", "b", "d"]
 print("Правильних:", sum(a == k for a, k in zip(answers, key)))
+
+def is_valid(login):
+    return 3 <= len(login) <= 12 and all(ch.isascii() and ch.isalnum() for ch in login)
+
+
+print(is_valid("olia2026"))
+print(is_valid("оля!"))
