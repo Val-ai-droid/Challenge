@@ -58,3 +58,6 @@ def is_valid(login):
 
 print(is_valid("olia2026"))
 print(is_valid("оля!"))
+
+words = ["кіт", "слон", "їжак", "бобер", "лис"]
+print(sorted(words, key=lambda w: (len(w), w)))
