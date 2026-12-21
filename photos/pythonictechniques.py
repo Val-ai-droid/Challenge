@@ -20,3 +20,5 @@ print([g for subject in grades for g in subject])
 
 cart = {"хліб": (32, 2), "сир": (145, 1), "молоко": (42, 3)}
 print(sum(price * qty for price, qty in cart.values()))
+
+print([(r, c) for r in range(2) for c in range(3)])
