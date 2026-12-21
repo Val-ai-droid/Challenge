@@ -887,6 +887,33 @@ for a in zoo:
         birds += 1
 print("Птахів:", birds)
 
+class Time:
+    def __init__(self, hours, minutes):
+        self.hours = hours
+        self.minutes = minutes
+
+    def to_minutes(self):
+        return self.hours * 60 + self.minutes
+
+    def __add__(self, minutes):
+        total = (self.to_minutes() + minutes) % (24 * 60)
+        return Time(total // 60, total % 60)
+
+    def __lt__(self, other):
+        return self.to_minutes() < other.to_minutes()
+
+    def __eq__(self, other):
+        return self.to_minutes() == other.to_minutes()
+
+    def __repr__(self):
+        return f"{self.hours:02d}:{self.minutes:02d}"
+
+start = Time(22, 50)
+print(start + 90)
+print(Time(8, 0) + 45 == Time(8, 45))
+lessons = [Time(13, 15), Time(8, 30), Time(10, 5), Time(8, 30) + 50]
+print(sorted(lessons))
+
 
 
 
