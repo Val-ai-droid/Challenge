@@ -70,3 +70,10 @@ current, *waiting = queue
 print("Заходить:", current)
 print("Чекають:", waiting)
 
+*_, year = "12.11.2026".split(".")
+print(year)
+
+team_a = ["Оля", "Іра"]
+team_b = ["Тарас"]
+print([*team_a, "Макс", *team_b])
+
