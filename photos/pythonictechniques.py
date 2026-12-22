@@ -302,3 +302,10 @@ if day in ("сб", "нд"):
 words = ["кіт", "слон", "миша"]
 result = [w.upper() for w in words if len(w) > 3]
 print(result)
+
+FREE_DELIVERY_FROM = 1000
+DELIVERY_RATE = 0.05
+
+total = 500
+delivery = total * DELIVERY_RATE if total < FREE_DELIVERY_FROM else 0
+print(f"Доставка: {delivery} грн")
