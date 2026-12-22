@@ -150,3 +150,14 @@ class Greeting:
 
 with Greeting():
     print("Як справи?")
+
+with open("names.txt", "w", encoding="utf-8") as f:
+    f.write("оля\nтарас\n")
+
+with open("names.txt", encoding="utf-8") as src, open("names_title.txt", "w", encoding="utf-8") as dst:
+    for line in src:
+        dst.write(line.title())
+
+with open("names_title.txt", encoding="utf-8") as f:
+    print(f.read().strip())
+    
