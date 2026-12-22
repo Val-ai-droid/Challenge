@@ -419,4 +419,12 @@ with Report("Покупки") as r:
     r.add("хліб")
     r.add("молоко")
 
+PASS_MARK = 10
+
+names = ["Оля", "Іра", "Тарас"]
+scores = [7, 12, 10]
+passed = [f"{name} ({score})" for name, score in zip(names, scores) if score >= PASS_MARK]
+print(", ".join(passed))
+
+
 
