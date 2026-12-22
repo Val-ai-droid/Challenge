@@ -231,4 +231,18 @@ def greet(name):
 
 print(greet("тарас"))
 
+def announce(func):
+    def wrapper(*args, **kwargs):
+        print("Запускаю", func.__name__)
+        return func(*args, **kwargs)
+    return wrapper
+
+
+@announce
+def area(w, h):
+    return w * h
+
+
+print(area(3, 4))
+
   
