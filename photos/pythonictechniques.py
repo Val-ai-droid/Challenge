@@ -298,4 +298,7 @@ for subject, mark in zip(subjects, marks):
 day = "нд"
 if day in ("сб", "нд"):
     print("Вихідний")
-    
+
+words = ["кіт", "слон", "миша"]
+result = [w.upper() for w in words if len(w) > 3]
+print(result)
