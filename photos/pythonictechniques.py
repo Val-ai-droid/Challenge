@@ -139,3 +139,14 @@ with open("test.txt", "w", encoding="utf-8") as f:
     print(f.closed)
 print(f.closed)
 
+class Greeting:
+    def __enter__(self):
+        print("Привіт!")
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        print("Бувай!")
+
+
+with Greeting():
+    print("Як справи?")
