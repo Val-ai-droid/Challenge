@@ -160,4 +160,18 @@ with open("names.txt", encoding="utf-8") as src, open("names_title.txt", "w", en
 
 with open("names_title.txt", encoding="utf-8") as f:
     print(f.read().strip())
-    
+
+class Banner:
+    def __init__(self, width):
+        self.width = width
+
+    def __enter__(self):
+        print("*" * self.width)
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        print("*" * self.width)
+
+
+with Banner(12):
+    print("Розпродаж!")
