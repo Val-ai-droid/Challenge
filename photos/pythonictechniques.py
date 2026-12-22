@@ -134,3 +134,8 @@ with open("log.txt", "w", encoding="utf-8") as f:
 
 for e in errors("log.txt"):
     print(e)
+
+with open("test.txt", "w", encoding="utf-8") as f:
+    print(f.closed)
+print(f.closed)
+
