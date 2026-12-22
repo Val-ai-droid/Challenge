@@ -266,4 +266,21 @@ print(square(5))
 print(square.__name__)
 print(square.__doc__)
 
+def positive_only(func):
+    def wrapper(*args):
+        if any(a < 0 for a in args):
+            print("Помилка: від'ємні числа")
+            return None
+        return func(*args)
+    return wrapper
+
+
+@positive_only
+def add(a, b):
+    return a + b
+
+
+print(add(2, 3))
+print(add(2, -3))
+
   
