@@ -343,3 +343,6 @@ print(sorted(domains))
 
 weeks = [[3, -1, 4, 0], [-2, 5, 1, -3]]
 print([t for week in weeks for t in week if t < 0])
+
+cart = [("хліб", 32, 2), ("кава", 210, 1), ("яблука", 45, 3)]
+print("Разом:", sum(price * qty for _, price, qty in cart), "грн")
