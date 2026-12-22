@@ -330,3 +330,9 @@ print({name: grade for name, grade in zip(names, grades)})
 
 grades = [9, 11, 12, 7]
 print(any(g == 12 for g in grades))
+
+route = ["Київ", "Житомир", "Рівне", "Львів"]
+start, *stops, end = route
+print("Звідки:", start)
+print("Зупинки:", stops)
+print("Куди:", end)
