@@ -346,3 +346,10 @@ print([t for week in weeks for t in week if t < 0])
 
 cart = [("хліб", 32, 2), ("кава", 210, 1), ("яблука", 45, 3)]
 print("Разом:", sum(price * qty for _, price, qty in cart), "грн")
+
+names = ["Оля", "Тарас", "Іра"]
+scores = [87, 95, 91]
+ranking = sorted(zip(names, scores), key=lambda p: p[1], reverse=True)
+for place, (name, score) in enumerate(ranking, start=1):
+    print(f"{place}. {name} — {score}")
+    
