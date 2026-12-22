@@ -289,4 +289,8 @@ def triangle_area(base, height):
 
 print(triangle_area(6, 4))
 
-  
+
+subjects = ["математика", "історія"]
+marks = [11, 9]
+for subject, mark in zip(subjects, marks):
+    print(f"{subject}: {mark}")
