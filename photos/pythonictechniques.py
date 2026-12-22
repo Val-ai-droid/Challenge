@@ -361,3 +361,20 @@ def squares_until(limit):
 
 
 print(list(squares_until(50)))
+
+def announce(func):
+    def wrapper(*args, **kwargs):
+        print("Починаю:", func.__name__)
+        result = func(*args, **kwargs)
+        print("Готово:", func.__name__)
+        return result
+    return wrapper
+
+
+@announce
+def make_tea(sugar):
+    return f"Чай з {sugar} ложками цукру"
+
+
+print(make_tea(2))
+
