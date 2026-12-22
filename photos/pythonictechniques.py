@@ -294,3 +294,8 @@ subjects = ["математика", "історія"]
 marks = [11, 9]
 for subject, mark in zip(subjects, marks):
     print(f"{subject}: {mark}")
+
+day = "нд"
+if day in ("сб", "нд"):
+    print("Вихідний")
+    
