@@ -352,4 +352,12 @@ scores = [87, 95, 91]
 ranking = sorted(zip(names, scores), key=lambda p: p[1], reverse=True)
 for place, (name, score) in enumerate(ranking, start=1):
     print(f"{place}. {name} — {score}")
-    
+
+def squares_until(limit):
+    n = 1
+    while n * n <= limit:
+        yield n * n
+        n += 1
+
+
+print(list(squares_until(50)))
