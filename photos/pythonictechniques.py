@@ -378,3 +378,11 @@ def make_tea(sugar):
 
 print(make_tea(2))
 
+text = "кіт сидить на вікні а кіт дивиться на пташку"
+lengths = {w: len(w) for w in set(text.split())}
+top = sorted(lengths.items(), key=lambda p: (-p[1], p[0]))[:3]
+for word, n in top:
+    print(word, n)
+  
+    
+
