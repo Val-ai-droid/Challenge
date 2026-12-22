@@ -383,6 +383,19 @@ lengths = {w: len(w) for w in set(text.split())}
 top = sorted(lengths.items(), key=lambda p: (-p[1], p[0]))[:3]
 for word, n in top:
     print(word, n)
-  
-    
+
+def read_scores(path):
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            name, score = line.strip().split(",")
+            yield name, int(score)
+
+
+with open("scores.csv", "w", encoding="utf-8") as f:
+    f.write("Оля,87\nТарас,95\nІра,91\n")
+
+name, score = max(read_scores("scores.csv"), key=lambda p: p[1])
+print(f"Переможець: {name} ({score})")
+
+
 
