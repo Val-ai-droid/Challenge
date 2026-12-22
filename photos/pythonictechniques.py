@@ -188,4 +188,21 @@ def banner(width):
 
 with banner(12):
     print("Розпродаж!")
+
+def stars(func):
+    def wrapper():
+        print("***")
+        func()
+        print("***")
+    return wrapper
+
+
+@stars
+def news():
+    print("Новини дня")
+
+
+news()
+
+
   
