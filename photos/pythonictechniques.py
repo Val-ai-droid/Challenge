@@ -426,5 +426,23 @@ scores = [7, 12, 10]
 passed = [f"{name} ({score})" for name, score in zip(names, scores) if score >= PASS_MARK]
 print(", ".join(passed))
 
+def safe(func):
+    def wrapper(*args, **kwargs):
+        try:
+            return func(*args, **kwargs)
+        except Exception as e:
+            print(f"Помилка у {func.__name__}: {e}")
+            return None
+    return wrapper
+
+
+@safe
+def divide(a, b):
+    return a / b
+
+
+print(divide(10, 2))
+print(divide(1, 0))
+
 
 
