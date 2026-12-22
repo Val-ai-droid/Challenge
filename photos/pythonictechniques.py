@@ -340,3 +340,6 @@ print("Куди:", end)
 emails = ["olia@gmail.com", "taras@ukr.net", "ira@gmail.com", "max@i.ua"]
 domains = {e.split("@")[1] for e in emails}
 print(sorted(domains))
+
+weeks = [[3, -1, 4, 0], [-2, 5, 1, -3]]
+print([t for week in weeks for t in week if t < 0])
