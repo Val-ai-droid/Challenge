@@ -204,5 +204,19 @@ def news():
 
 news()
 
+def twice(func):
+    def wrapper():
+        func()
+        func()
+    return wrapper
+
+
+@twice
+def cheer():
+    print("Гол!")
+
+
+cheer()
+
 
   
