@@ -283,4 +283,10 @@ def add(a, b):
 print(add(2, 3))
 print(add(2, -3))
 
+def triangle_area(base, height):
+    return base * height / 2
+
+
+print(triangle_area(6, 4))
+
   
