@@ -175,3 +175,17 @@ class Banner:
 
 with Banner(12):
     print("Розпродаж!")
+
+from contextlib import contextmanager
+
+
+@contextmanager
+def banner(width):
+    print("*" * width)
+    yield
+    print("*" * width)
+
+
+with banner(12):
+    print("Розпродаж!")
+  
