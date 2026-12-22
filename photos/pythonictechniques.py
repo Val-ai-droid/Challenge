@@ -320,4 +320,6 @@ def grade_word(g):
 
 for g in [11, 8, 3]:
     print(g, grade_word(g))
-    
+
+    words = ["Python", "це", "легко"]
+print([len(w) for w in words])
