@@ -309,3 +309,15 @@ DELIVERY_RATE = 0.05
 total = 500
 delivery = total * DELIVERY_RATE if total < FREE_DELIVERY_FROM else 0
 print(f"Доставка: {delivery} грн")
+
+def grade_word(g):
+    if g >= 10:
+        return "високий"
+    if g >= 7:
+        return "достатній"
+    return "початковий"
+
+
+for g in [11, 8, 3]:
+    print(g, grade_word(g))
+    
