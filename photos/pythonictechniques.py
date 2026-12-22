@@ -245,4 +245,25 @@ def area(w, h):
 
 print(area(3, 4))
 
+from functools import wraps
+
+
+def log(func):
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        print("Виклик", func.__name__)
+        return func(*args, **kwargs)
+    return wrapper
+
+
+@log
+def square(x):
+    """Повертає квадрат числа."""
+    return x * x
+
+
+print(square(5))
+print(square.__name__)
+print(square.__doc__)
+
   
