@@ -323,3 +323,10 @@ for g in [11, 8, 3]:
 
     words = ["Python", "це", "легко"]
 print([len(w) for w in words])
+
+names = ["Оля", "Іра"]
+grades = [11, 12]
+print({name: grade for name, grade in zip(names, grades)})
+
+grades = [9, 11, 12, 7]
+print(any(g == 12 for g in grades))
