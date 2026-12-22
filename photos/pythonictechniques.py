@@ -218,5 +218,17 @@ def cheer():
 
 cheer()
 
+def uppercase(func):
+    def wrapper(*args, **kwargs):
+        return func(*args, **kwargs).upper()
+    return wrapper
+
+
+@uppercase
+def greet(name):
+    return f"привіт, {name}"
+
+
+print(greet("тарас"))
 
   
