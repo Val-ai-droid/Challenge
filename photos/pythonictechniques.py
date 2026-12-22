@@ -397,5 +397,26 @@ with open("scores.csv", "w", encoding="utf-8") as f:
 name, score = max(read_scores("scores.csv"), key=lambda p: p[1])
 print(f"Переможець: {name} ({score})")
 
+class Report:
+    def __init__(self, title):
+        self.title = title
+        self.lines = []
+
+    def add(self, line):
+        self.lines.append(line)
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        print(self.title)
+        for i, line in enumerate(self.lines, start=1):
+            print(f"{i}. {line}")
+        print("Усього:", len(self.lines))
+
+
+with Report("Покупки") as r:
+    r.add("хліб")
+    r.add("молоко")
 
 
