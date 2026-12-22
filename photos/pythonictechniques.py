@@ -336,3 +336,7 @@ start, *stops, end = route
 print("Звідки:", start)
 print("Зупинки:", stops)
 print("Куди:", end)
+
+emails = ["olia@gmail.com", "taras@ukr.net", "ira@gmail.com", "max@i.ua"]
+domains = {e.split("@")[1] for e in emails}
+print(sorted(domains))
