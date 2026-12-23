@@ -119,3 +119,29 @@ todos.append("Купити хліб")
 todos.append("Зробити домашку")
 for i, item in enumerate(todos, start=1):
     print(f"{i}. {item}")  
+
+    todos = []
+while True:
+    choice = input("Вибір (2 — додати, 0 — вихід): ")
+    if choice == "2":
+        todos.append(input("Нова справа: "))
+    elif choice == "0":
+        break
+print(todos)
+
+todos = []
+while True:
+    choice = input("Вибір (2 — додати, 0 — вихід): ")
+    if choice == "2":
+        todos.append(input("Нова справа: "))
+    elif choice == "0":
+        break
+print(todos)
+
+todos = ["Купити хліб", "Зробити домашку"]
+number = int(input("Номер виконаної справи: "))
+if 1 <= number <= len(todos):
+    print("Виконано:", todos.pop(number - 1))
+else:
+    print("Немає такого номера")
+print(todos)
