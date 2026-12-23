@@ -145,3 +145,45 @@ if 1 <= number <= len(todos):
 else:
     print("Немає такого номера")
 print(todos)
+
+text = """Python простий. Python потужний. Я вчу Python щодня!
+Щодня я пишу код, і код стає кращим."""
+
+clean = text.lower()
+for mark in ".,!?":
+    clean = clean.replace(mark, "")
+words = clean.split()
+
+counts = {}
+for word in words:
+    counts[word] = counts.get(word, 0) + 1
+
+sentences = text.count(".") + text.count("!") + text.count("?")
+top = sorted(counts.items(), key=lambda pair: pair[1], reverse=True)[:3]
+
+print("Символів:", len(text))
+print("Слів:", len(words))
+print("Речень:", sentences)
+print("Найчастіші слова:")
+for word, n in top:
+    print(f"  {word} — {n}")
+
+text = "Я люблю Python. Python класний!"
+print("Символів:", len(text))
+print("Слів:", len(text.split()))
+
+text = "Я люблю Python. Python класний!"
+print("Символів:", len(text))
+print("Слів:", len(text.split()))
+
+words = "я люблю python python класний".split()
+counts = {}
+for word in words:
+    counts[word] = counts.get(word, 0) + 1
+print(counts)
+
+counts = {"я": 1, "люблю": 1, "python": 2, "класний": 1}
+best = max(counts, key=counts.get)
+print(f"Найчастіше: {best} ({counts[best]} рази)")
+
+
