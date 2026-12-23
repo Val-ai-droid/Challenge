@@ -64,3 +64,58 @@ elif guess > secret:
     print("Менше!")
 else:
     print("Вгадав!")   
+
+secret = 42
+attempts = 0
+while True:
+    guess = int(input("Твоє число: "))
+    attempts += 1
+    if guess < secret:
+        print("Більше!")
+    elif guess > secret:
+        print("Менше!")
+    else:
+        print(f"Вгадав за {attempts} спроб!")
+        break
+
+secret = 42
+for attempt in range(1, 6):
+    guess = int(input(f"Спроба {attempt}: "))
+    if guess == secret:
+        print("Вгадав!")
+        break
+    print("Більше!" if guess < secret else "Менше!")
+else:
+    print(f"Програв! Число було {secret}")   
+
+    todos = []
+
+while True:
+    print("\n1 — показати  2 — додати  3 — виконано  0 — вихід")
+    choice = input("Вибір: ")
+    if choice == "1":
+        if not todos:
+            print("Список порожній")
+        for i, item in enumerate(todos, start=1):
+            print(f"{i}. {item}")
+    elif choice == "2":
+        todos.append(input("Нова справа: "))
+        print("Додано!")
+    elif choice == "3":
+        number = int(input("Номер виконаної справи: "))
+        if 1 <= number <= len(todos):
+            done = todos.pop(number - 1)
+            print(f"Виконано: {done}")
+        else:
+            print("Немає такого номера")
+    elif choice == "0":
+        print("Бувай!")
+        break
+    else:
+        print("Невідома команда")
+
+todos = []
+todos.append("Купити хліб")
+todos.append("Зробити домашку")
+for i, item in enumerate(todos, start=1):
+    print(f"{i}. {item}")  
