@@ -16,3 +16,7 @@ print(f"Рахунок: {bill:.2f} грн")
 bill = float(input("Сума рахунку, грн: "))
 print(f"Рахунок: {bill:.2f} грн")
 
+bill = float(input("Сума рахунку, грн: "))
+tip_percent = int(input("Чайові, %: "))
+tip = bill * tip_percent / 100
+print(f"Чайові: {tip:.2f} грн")
